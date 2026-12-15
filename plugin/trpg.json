@@ -1,0 +1,1792 @@
+{
+  "systems": [
+    {
+      "class": "coc6",
+      "name": "CoC6",
+      "color": "maroon"
+    },
+    {
+      "class": "coc7",
+      "name": "CoC7",
+      "color": "maroon"
+    },
+    {
+      "class": "emoklore",
+      "name": "エモクロア",
+      "color": "teal"
+    }
+  ],
+  "characters": [
+    {
+      "id": "poireau-vg",
+      "name": "Poireau・Van・Gabe",
+      "kana": "ポワワ・ヴァン・ゲイブ",
+      "image": [
+        {
+          "label": "冬山登山着",
+          "background": {
+            "color": "#B5C18B",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230629_trpg-poireau-vg.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "梅雨時期の普段着",
+          "background": {
+            "color": "#B5C18B",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20260915_trpg-poireau-vg.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "カナダ",
+      "gender": "男",
+      "state": "alive",
+      "age": 25,
+      "birthday": "04-25",
+      "height": 176,
+      "weight": 71,
+      "job": "山岳カメラマン",
+      "scenario": "狂気山脈",
+      "color": "#B5C18B",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/feWc57IS7FDF/coc6",
+          "status": {
+            "STR": 15,
+            "CON": 11,
+            "POW": 13,
+            "DEX": 12,
+            "APP": 12,
+            "SIZ": 14,
+            "INT": 9,
+            "EDU": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "nonoyama-s",
+      "name": "野之山 千山",
+      "kana": "ののやま せんざん",
+      "image": [
+        {
+          "label": "通常の姿",
+          "background": {
+            "color": "#A6DDBC",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20260414_trpg-nonoyama-s.webp",
+              "alt": "戦闘時"
+            }
+          ]
+        },
+        {
+          "label": "人間の姿",
+          "background": {
+            "color": "#A6DDBC",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "ai",
+          "credit": "Gemini",
+          "items": [
+            {
+              "src": "img/trpg/20260414_trpg-nonoyama-s01.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 190,
+      "ageNote": "190（人間換算：19）",
+      "birthday": "03-30",
+      "height": 175,
+      "weight": 62,
+      "job": "妖狸",
+      "scenario": "死ね！花粉",
+      "color": "#A6DDBC",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/m3lxPvOl6RlD/coc6",
+          "status": {
+            "STR": 17,
+            "CON": 12,
+            "POW": 15,
+            "DEX": 13,
+            "APP": 10,
+            "SIZ": 15,
+            "INT": 11,
+            "EDU": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "mizunoe-m",
+      "name": "水之江 廻",
+      "kana": "みずのえ めぐる",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#B53884",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20260130_trpg-mizunoe-m.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 26,
+      "birthday": "08-12",
+      "height": 165,
+      "weight": 64,
+      "job": "私立探偵",
+      "scenario": "Re:chain",
+      "color": "#B53884",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/Z6ql1-i1uMJE/coc6",
+          "status": {
+            "STR": 17,
+            "CON": 9,
+            "POW": 12,
+            "DEX": 10,
+            "APP": 16,
+            "SIZ": 10,
+            "INT": 15,
+            "EDU": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "iboshi-r",
+      "name": "違星 諒芽",
+      "kana": "いぼし りょうが",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#C7C7C7",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240223_trpg-iboshi-r.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "ナース衣装",
+          "background": {
+            "color": "#C7C7C7",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20260111_trpg-iboshi-r.webp",
+              "alt": "恥ずかしい時の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 31,
+      "birthday": "05-09",
+      "height": 170,
+      "weight": 66,
+      "job": "教授",
+      "scenario": "泉下ノ葬送",
+      "color": "#C7C7C7",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/U4bCJInxJavr/coc6",
+          "status": {
+            "STR": 15,
+            "CON": 13,
+            "POW": 14,
+            "DEX": 17,
+            "APP": 6,
+            "SIZ": 14,
+            "INT": 12,
+            "EDU": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "ikazuki-a",
+      "name": "猪鹿月 葵海",
+      "kana": "いかつき あおみ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#B3B3D6",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20251016_trpg-ikazuki-a.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "コスプレ衣装",
+          "background": {
+            "color": "#B3B3D6",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20251016_trpg-ikazuki-a01.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "lost",
+      "age": 16,
+      "birthday": "09-16",
+      "height": 170,
+      "weight": 57,
+      "job": "高校生",
+      "scenario": "████が消えた夏",
+      "color": "#B3B3D6",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/aaylKGgs7q3Z/coc6",
+          "status": {
+            "STR": 13,
+            "CON": 9,
+            "POW": 17,
+            "DEX": 14,
+            "APP": 11,
+            "SIZ": 17,
+            "INT": 10,
+            "EDU": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "hajimeta-m",
+      "name": "始田 祭",
+      "kana": "はじめた まつり",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#8B1912",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20250904_trpg-hajimeta-m01.webp",
+              "alt": "成功時"
+            },
+            {
+              "src": "img/gallery/20250904_trpg-hajimeta-m02.webp",
+              "alt": "失敗"
+            },
+            {
+              "src": "img/gallery/20250904_trpg-hajimeta-m03.webp",
+              "alt": "クリティカル"
+            },
+            {
+              "src": "img/gallery/20250904_trpg-hajimeta-m04.webp",
+              "alt": "ファンブル"
+            },
+            {
+              "src": "img/gallery/20250904_trpg-hajimeta-m.webp",
+              "alt": "戦闘時"
+            }
+          ]
+        }
+      ],
+      "country": "霧屑街",
+      "gender": "男",
+      "state": "lost",
+      "age": 20,
+      "birthday": "08-05",
+      "height": 166,
+      "weight": 58,
+      "job": "人肉工場運営者",
+      "scenario": "一喰即犯",
+      "color": "#8B1912",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/O8lxv-ON8Gy5/coc6",
+          "status": {
+            "STR": 11,
+            "CON": 14,
+            "POW": 14,
+            "DEX": 18,
+            "APP": 6,
+            "SIZ": 11,
+            "INT": 9,
+            "EDU": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "hoshimitsu-y",
+      "name": "星光 祐花",
+      "kana": "ほしみつ ゆうか",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#F08604",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20250317_trpg-hoshimitsu-y.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 17,
+      "birthday": "12-18",
+      "height": 145,
+      "weight": 43,
+      "job": "高校生",
+      "scenario": "優しいエッチなお兄さんかお姉さんに監禁されて生きてるだけでえらいね〜よしよし〜されるだけのシナリオ（仮称）",
+      "color": "#F08604",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/aYBmIRoWA5dG/coc6",
+          "status": {
+            "STR": 16,
+            "CON": 16,
+            "POW": 15,
+            "DEX": 9,
+            "APP": 7,
+            "SIZ": 9,
+            "INT": 10,
+            "EDU": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "kuroyanagi-t",
+      "name": "畔柳 隆道",
+      "kana": "くろやなぎ たかみち",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#000000",
+            "image": "img/trpg/color_white-texture.jpg"
+          },
+          "inner": {
+            "color": "#9AC6D9",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t01.webp",
+              "alt": "楽な表情"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t02.webp",
+              "alt": "嬉しい表情"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t03.webp",
+              "alt": "悲しい表情"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t04.webp",
+              "alt": "困った表情"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t05.webp",
+              "alt": "成功時"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t06.webp",
+              "alt": "失敗時"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t07.webp",
+              "alt": "クリティカル時"
+            },
+            {
+              "src": "img/gallery/20250302_trpg-kuroyanagi-t08.webp",
+              "alt": "ファンブル時"
+            }
+          ]
+        },
+        {
+          "label": "ゲーム時衣装",
+          "background": {
+            "color": "#9AC6D9",
+            "image": null
+          },
+          "inner": {
+            "color": "#000000",
+            "image": "img/trpg/color_white-texture.jpg"
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20221208_trpg-kuroyanagi-t.webp",
+              "alt": "嫌悪の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 21,
+      "birthday": "10-27",
+      "height": 182,
+      "weight": 68,
+      "job": "大学生",
+      "scenario": "The Hog Game",
+      "color": "#9AC6D9",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/yeUensQoEnGR/coc6",
+          "status": {
+            "STR": 7,
+            "CON": 4,
+            "POW": 13,
+            "DEX": 14,
+            "APP": 11,
+            "SIZ": 15,
+            "INT": 13,
+            "EDU": 15,
+            "耐久": 10,
+            "MP": 13,
+            "DB": 0,
+            "SAN": 44
+          }
+        }
+      ]
+    },
+    {
+      "id": "komaya-k",
+      "name": "駒谷 華美",
+      "kana": "こまや はなび",
+      "image": [
+        {
+          "label": "登山着",
+          "background": {
+            "color": "#B22222",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240624_trpg-komaya-k.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 25,
+      "birthday": "02-14",
+      "height": 156,
+      "weight": 52,
+      "job": "自衛官",
+      "scenario": "遭難者C",
+      "color": "#B22222",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/atUbl4hgkUrt/coc6",
+          "status": {
+            "STR": 15,
+            "CON": 16,
+            "POW": 9,
+            "DEX": 16,
+            "APP": 11,
+            "SIZ": 11,
+            "INT": 12,
+            "EDU": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "nakaema-a",
+      "name": "仲栄真 あや",
+      "kana": "なかえま あや",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240429_trpg-nakaema-a.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": null,
+      "gender": "女",
+      "state": "alive",
+      "age": 20,
+      "birthday": "08-03",
+      "height": 190,
+      "weight": 73,
+      "job": "要人のメイド",
+      "scenario": null,
+      "color": "#FFFFFF",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/cqlViVNOctmE/coc6",
+          "status": {
+            "STR": 11,
+            "CON": 15,
+            "POW": 15,
+            "DEX": 10,
+            "APP": 15,
+            "SIZ": 18,
+            "INT": 12,
+            "EDU": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "saga-h",
+      "name": "嵯蛾 知万",
+      "kana": "さが はるま",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#B1A4C6",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240407_trpg-saga-h.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 20,
+      "birthday": "09-14",
+      "height": 145,
+      "weight": 47,
+      "job": "占い師",
+      "scenario": "芋虫",
+      "color": "#B1A4C6",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/znD68aTgIA4h/coc6",
+          "status": {
+            "STR": 13,
+            "CON": 16,
+            "POW": 10,
+            "DEX": 13,
+            "APP": 12,
+            "SIZ": 10,
+            "INT": 17,
+            "EDU": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "matsuyama-h",
+      "name": "松山 一",
+      "kana": "まつやま はじめ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#FFCB3F",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20221124_trpg-matsuyama-h01.webp",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/gallery/20221124_trpg-matsuyama-h.webp",
+              "alt": "うさ耳時"
+            }
+          ]
+        },
+        {
+          "label": "水着",
+          "background": {
+            "color": "#FFCB3F",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230218_trpg-matsuyama-h.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "クリスマス衣装",
+          "background": {
+            "color": "#FFCB3F",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240107_trpg-matsuyama-h.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "そば打ち衣装",
+          "background": {
+            "color": "#FFCB3F",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20221231_trpg-matsuyama-h.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 27,
+      "birthday": "01-12",
+      "height": 185,
+      "weight": 71,
+      "job": "大学生",
+      "scenario": "ワンルーム・ディスコン",
+      "color": "#FFCB3F",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/coc6",
+          "status": {
+            "STR": 8,
+            "CON": 8,
+            "POW": 15,
+            "DEX": 15,
+            "APP": 15,
+            "SIZ": 15,
+            "INT": 12,
+            "EDU": 15
+          }
+        },
+        {
+          "system": "emoklore",
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/emoklore",
+          "status": {
+            "身体": 1,
+            "器用": 5,
+            "精神": 5,
+            "五感": 2,
+            "知力": 4,
+            "魅力": 5,
+            "社会": 5,
+            "運勢": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "funatsuki-j",
+      "name": "船着 人",
+      "kana": "ふなつき じん",
+      "image": [
+        {
+          "label": "通常",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20231117_trpg-funatsuki-j.webp",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/gallery/20231117_trpg-funatsuki-j01.webp",
+              "alt": "困った表情"
+            },
+            {
+              "src": "img/gallery/20231117_trpg-funatsuki-j02.webp",
+              "alt": "嬉しい時"
+            }
+          ]
+        }
+      ],
+      "country": "未来",
+      "gender": "男",
+      "state": "lost",
+      "age": 55,
+      "birthday": "07-24",
+      "height": 175,
+      "weight": 80,
+      "job": "宇宙飛行士",
+      "scenario": "漂流宙域",
+      "color": null,
+      "sheets": [
+        {
+          "system": "emoklore",
+          "url": "https://charash.jp/view/O2wazkw3645U/emoklore",
+          "status": {
+            "身体": 4,
+            "器用": 4,
+            "精神": 4,
+            "五感": 4,
+            "知力": 4,
+            "魅力": 3,
+            "社会": 2,
+            "運勢": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "hugh-m",
+      "name": "Hugh・Mans",
+      "kana": "ヒュー・マンス",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#861C2A",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230810_trpg-hugh-m.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "スペイン",
+      "gender": "男",
+      "state": "alive",
+      "age": 30,
+      "birthday": "01-08",
+      "height": 180,
+      "weight": 65,
+      "job": "ストーカー",
+      "scenario": "グラトニヰ",
+      "color": "#861C2A",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/rGFUdU8t37UA/coc6",
+          "status": {
+            "STR": 11,
+            "CON": 13,
+            "POW": 12,
+            "DEX": 10,
+            "APP": 12,
+            "SIZ": 12,
+            "INT": 16,
+            "EDU": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "chikami-m",
+      "name": "千頭 学",
+      "kana": "ちかみ まなぶ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230430_trpg-chikami-m.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": null,
+      "gender": "男",
+      "state": "alive",
+      "age": 10,
+      "birthday": "10-08",
+      "height": 115,
+      "weight": 19,
+      "job": "小学生",
+      "scenario": "浅草デリストゥラ",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/QOCETWDl5SiM/coc6",
+          "status": {
+            "STR": 11,
+            "CON": 10,
+            "POW": 11,
+            "DEX": 10,
+            "APP": 13,
+            "SIZ": 4,
+            "INT": 16,
+            "EDU": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "fukuyama-n",
+      "name": "福山 直樹",
+      "kana": "ふくやま なおき",
+      "image": [
+        {
+          "label": "学校制服",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230325_trpg-fukuyama-n.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 16,
+      "birthday": "05-08",
+      "height": 160,
+      "weight": 54,
+      "job": "高校生",
+      "scenario": "月と共に鳴く",
+      "color": null,
+      "sheets": [
+        {
+          "system": "emoklore",
+          "url": "https://charash.jp/view/uHhpSDy787Yw/emoklore",
+          "status": {
+            "身体": 5,
+            "器用": 3,
+            "精神": 3,
+            "五感": 5,
+            "知力": 3,
+            "魅力": 1,
+            "社会": 5,
+            "運勢": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "tanaka-s",
+      "name": "田中 さち子",
+      "kana": "たなか さちこ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#FF00FF",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230311_trpg-tanaka-s.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "バイク有",
+          "background": {
+            "color": "#FF00FF",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230311_trpg-tanaka-s01.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 36,
+      "birthday": "07-27",
+      "height": 165,
+      "weight": 56,
+      "job": "設計技術者",
+      "scenario": "村ホラーRTA",
+      "color": "#FF00FF",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/qMoQzfJijYUR/coc6",
+          "status": {
+            "STR": 12,
+            "CON": 10,
+            "POW": 9,
+            "DEX": 8,
+            "APP": 14,
+            "SIZ": 14,
+            "INT": 15,
+            "EDU": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "doteuchi-n",
+      "name": "土手内 薺",
+      "kana": "どてうち なずな",
+      "image": [
+        {
+          "label": "先生の姿",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20220914_trpg-doteuchi-n.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "南国の姿",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20220915_trpg-doteuchi-n.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 25,
+      "birthday": "02-24",
+      "height": 190,
+      "weight": 85,
+      "job": "美術教師",
+      "scenario": "ソープスクール",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/CdJCs51YlY1-/coc6",
+          "status": {
+            "STR": 12,
+            "CON": 8,
+            "POW": 11,
+            "DEX": 12,
+            "APP": 9,
+            "SIZ": 17,
+            "INT": 17,
+            "EDU": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "takinami-t",
+      "name": "滝波 多佳子",
+      "kana": "たきなみ たかこ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20220825_trpg-takinami-t.webp",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/gallery/20220825_trpg-takinami-t01.webp",
+              "alt": "苦しい表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "lost",
+      "age": 70,
+      "birthday": "05-26",
+      "height": 155,
+      "weight": 49,
+      "job": "元自衛隊パイロット",
+      "scenario": "砂糖菓子7つ",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/wNMdA3dcvr3d/coc6",
+          "status": {
+            "STR": 12,
+            "CON": 15,
+            "POW": 13,
+            "DEX": 11,
+            "APP": 12,
+            "SIZ": 11,
+            "INT": 13,
+            "EDU": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "yadav-v",
+      "name": "विराट・लोकेश・यादव",
+      "kana": "ヴィラット・ロケシュ・ヤーダヴ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20220504_trpg-yadav-v.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        },
+        {
+          "label": "仕事着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20221110_trpg-ravi.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "インド",
+      "gender": "不明",
+      "state": "alive",
+      "age": 30,
+      "birthday": "11-25",
+      "height": 198,
+      "weight": 86,
+      "job": "ジュエリー職人",
+      "scenario": "沼男は誰だ？",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/dzTIhqz-A8AI/coc6",
+          "status": {
+            "STR": 12,
+            "CON": 6,
+            "POW": 10,
+            "DEX": 10,
+            "APP": 10,
+            "SIZ": 18,
+            "INT": 13,
+            "EDU": 10
+          }
+        },
+        {
+          "system": "emoklore",
+          "url": "https://charash.jp/view/dzTIhqz-A8AI/emoklore",
+          "status": {
+            "身体": 2,
+            "器用": 5,
+            "精神": 3,
+            "五感": 4,
+            "知力": 4,
+            "魅力": 3,
+            "社会": 4,
+            "運勢": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "sikakura-m",
+      "name": "鹿倉 美穂",
+      "kana": "しかくら みほ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#A89165",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20211109_trpg-sikakura-m01.webp",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/gallery/20211109_trpg-sikakura-m02.webp",
+              "alt": "眼鏡なし"
+            }
+          ]
+        },
+        {
+          "label": "ミニ",
+          "background": {
+            "color": "#A89165",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20230404_design01.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 29,
+      "birthday": "08-14",
+      "height": 170,
+      "weight": 56,
+      "job": "ジャーナリスト",
+      "scenario": "旅館の捕食者",
+      "color": "#A89165",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/FvbEJoobqRlA/coc6",
+          "status": {
+            "STR": 9,
+            "CON": 5,
+            "POW": 7,
+            "DEX": 12,
+            "APP": 8,
+            "SIZ": 16,
+            "INT": 15,
+            "EDU": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "shimon-i",
+      "name": "紫門 いつき",
+      "kana": "しもん いつき",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20210704_trpg-shimon-i01.webp",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/gallery/20210704_trpg-shimon-i03.webp",
+              "alt": "ヘルメットなし"
+            }
+          ]
+        },
+        {
+          "label": "仕事着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20210704_trpg-shimon-i02.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "女",
+      "state": "alive",
+      "age": 30,
+      "birthday": "05-09",
+      "height": 175,
+      "weight": 65,
+      "job": "山岳救助隊",
+      "scenario": "おばあちゃんちの裏山でカブトムシ捜索大作戦",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/gMVMapfOTsor/coc6",
+          "status": {
+            "STR": 15,
+            "CON": 16,
+            "POW": 13,
+            "DEX": 9,
+            "APP": 7,
+            "SIZ": 14,
+            "INT": 14,
+            "EDU": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "taya-a",
+      "name": "田屋 昭信",
+      "kana": "たや あきのぶ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "material",
+          "credit": {
+            "name": "おさむメーカー",
+            "url": "https://picrew.me/ja/image_maker/1787745"
+          },
+          "items": [
+            {
+              "src": "img/trpg/1787745_Pri7Nwcm.png",
+              "alt": "通常の表情"
+            },
+            {
+              "src": "img/trpg/1787745_i6a3GMWt.png",
+              "alt": "ヘルメットなし"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 22,
+      "birthday": "03-14",
+      "height": 175,
+      "weight": 60,
+      "job": "ヒモ",
+      "scenario": "旧々校舎の七不思議",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/fQT_yk3GilqL/coc6",
+          "status": {
+            "STR": 7,
+            "CON": 9,
+            "POW": 12,
+            "DEX": 8,
+            "APP": 16,
+            "SIZ": 13,
+            "INT": 11,
+            "EDU": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "akise-r",
+      "name": "秋瀬 凛太郎",
+      "kana": "あきせ りんたろう",
+      "image": null,
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 27,
+      "birthday": "12-25",
+      "height": 149,
+      "weight": 80,
+      "job": "デザイナー",
+      "scenario": "カタシロ",
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc7",
+          "url": "https://charash.jp/view/0ZGc5CTtZNKv/coc7",
+          "status": {
+            "STR": 65,
+            "CON": 25,
+            "POW": 45,
+            "DEX": 40,
+            "APP": 45,
+            "SIZ": 65,
+            "INT": 50,
+            "EDU": 50
+          }
+        }
+      ]
+    },
+    {
+      "id": "shimoto-s",
+      "name": "下戸 角",
+      "kana": "しもと すみ",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#4F4B59",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240411_illust.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 30,
+      "birthday": "05-24",
+      "height": 165,
+      "weight": 58,
+      "job": "精神科医",
+      "scenario": "異説・狂人日記",
+      "color": "#4F4B59",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/miv0nJ7LHMdh/coc6",
+          "status": {
+            "STR": 10,
+            "CON": 11,
+            "POW": 12,
+            "DEX": 11,
+            "APP": 9,
+            "SIZ": 13,
+            "INT": 14,
+            "EDU": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanbe-m",
+      "name": "上戸 丸",
+      "kana": "かんべ まる",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": "#4F4B59",
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "self",
+          "items": [
+            {
+              "src": "img/gallery/20240410_illust.webp",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 30,
+      "birthday": "05-24",
+      "height": 165,
+      "weight": 58,
+      "job": "精神科医",
+      "scenario": "異説・狂人日記",
+      "color": "#4F4B59",
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/CoqJifozYtmk/coc6",
+          "status": {
+            "STR": 10,
+            "CON": 11,
+            "POW": 12,
+            "DEX": 11,
+            "APP": 9,
+            "SIZ": 13,
+            "INT": 14,
+            "EDU": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "komiyama-s",
+      "name": "小見山 伸一",
+      "kana": "こみやま しんいち",
+      "image": [
+        {
+          "label": "普段着",
+          "background": {
+            "color": null,
+            "image": null
+          },
+          "inner": {
+            "color": "#FFFFFF",
+            "image": null
+          },
+          "origin": "material",
+          "credit": {
+            "name": "立ち絵風男子メーカー By krmr",
+            "url": "https://picrew.me/ja/image_maker/523501"
+          },
+          "items": [
+            {
+              "src": "img/trpg/169553292601937269.png",
+              "alt": "通常の表情"
+            }
+          ]
+        }
+      ],
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 20,
+      "birthday": "10-24",
+      "height": 167,
+      "weight": 62,
+      "job": "キャスト",
+      "scenario": null,
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/B1w_Iq2bbrw3/coc6",
+          "status": {
+            "STR": 13,
+            "CON": 13,
+            "POW": 15,
+            "DEX": 13,
+            "APP": 10,
+            "SIZ": 12,
+            "INT": 16,
+            "EDU": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "tanahashi-y",
+      "name": "棚橋 友嗣",
+      "kana": "たなはし ゆうじ",
+      "image": null,
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 16,
+      "ageNote": "16（高2）",
+      "birthday": "04-30",
+      "height": 157,
+      "weight": 50,
+      "job": "高校生",
+      "scenario": null,
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/8rbs4Q4H7HX4/coc6",
+          "status": {
+            "STR": 10,
+            "CON": 9,
+            "POW": 11,
+            "DEX": 15,
+            "APP": 13,
+            "SIZ": 9,
+            "INT": 16,
+            "EDU": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "shikimi-d",
+      "name": "食見 独歩",
+      "kana": "しきみ どっぽ",
+      "image": null,
+      "country": "日本",
+      "gender": "男",
+      "state": "alive",
+      "age": 21,
+      "birthday": "06-26",
+      "height": 170,
+      "weight": 65,
+      "job": "小説家",
+      "scenario": null,
+      "color": null,
+      "sheets": [
+        {
+          "system": "coc6",
+          "url": "https://charash.jp/view/d05Wdw_JpJWg/coc6",
+          "status": {
+            "STR": 14,
+            "CON": 13,
+            "POW": 13,
+            "DEX": 9,
+            "APP": 16,
+            "SIZ": 14,
+            "INT": 15,
+            "EDU": 8
+          }
+        }
+      ]
+    }
+  ]
+}

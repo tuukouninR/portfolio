@@ -1,0 +1,3791 @@
+{
+  "tags": [
+    {
+      "class": "illustration",
+      "name": "イラスト",
+      "color": "teal"
+    },
+    {
+      "class": "design",
+      "name": "デザイン",
+      "color": "purple"
+    },
+    {
+      "class": "handmade",
+      "name": "雑貨・ハンドメイド",
+      "color": "maroon"
+    },
+    {
+      "class": "print",
+      "name": "印刷物・パッケージ"
+    },
+    {
+      "class": "web",
+      "name": "Web・バナー"
+    },
+    {
+      "class": "digital",
+      "name": "デジタル"
+    },{
+      "class": "analog-mix",
+      "name": "アナログ混用"
+    },
+    {
+      "class": "resin",
+      "name": "レジン"
+    },
+    {
+      "class": "fanart",
+      "name": "二次創作"
+    },
+    {
+      "class": "trpg",
+      "name": "TRPG関連"
+    },
+    {
+      "class": "character",
+      "name": "創作キャラクター"
+    },
+    {
+      "class": "assignment",
+      "name": "課題"
+    },
+    {
+      "class": "work",
+      "name": "仕事"
+    },
+    {
+      "class": "sketch",
+      "name": "デッサン"
+    },
+    {
+      "class": "analog",
+      "name": "アナログ"
+    }
+  ],
+  "works": [
+    {
+      "id": "20201228_2021newyear",
+      "title": "2021年年賀状",
+      "date": "2020-12-28",
+      "images": [
+        {
+          "src": "img/gallery/20201228_2021newyear.webp",
+          "alt": "2021年年賀状 完成版"
+        },
+        {
+          "src": "img/gallery/20201228_2021newyear01.webp",
+          "alt": "ラフ案1"
+        },
+        {
+          "src": "img/gallery/20201228_2021newyear02.webp",
+          "alt": "ラフ案2"
+        },
+        {
+          "src": "img/gallery/20201228_2021newyear03.webp",
+          "alt": "ラフ案3"
+        },
+        {
+          "src": "img/gallery/20201228_2021newyear04.webp",
+          "alt": "ラフ案4"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": [
+        "丑年の年賀状。牛にちなみ、牛乳パックをモチーフにデザインした。",
+        "複数のラフ案を作り、家族の意見や実際に印刷したときの見え方をふまえて最終案を決めた。牛乳パック本体のデザインは気に入っているが、全体のレイアウトには改善の余地がある。"
+      ]
+    },
+    {
+      "id": "20100101_assignment",
+      "title": "イメージデッサン",
+      "date": "2010-01-01",
+      "images": [
+        {
+          "src": "img/gallery/20100101_assignment.webp",
+          "alt": "イメージデッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["高校1年の課題。鉛筆で描いたイメージデッサン。"]
+    },
+    {
+      "id": "20110713_assignment",
+      "title": "デッサン",
+      "date": "2011-07-13",
+      "images": [
+        {
+          "src": "img/gallery/20110713_assignment.webp",
+          "alt": "デッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["高校2年の課題。木炭で描いた彫刻のデッサン。"]
+    },
+    {
+      "id": "20110727_1assignment",
+      "title": "じゅう茶",
+      "date": "2011-07-27",
+      "images": [
+        {
+          "src": "img/gallery/20110727_1assignment01.webp",
+          "alt": "じゅう茶ペットボトル"
+        },
+        {
+          "src": "img/gallery/20110727_1assignment03.webp",
+          "alt": "じゅう茶ポスター"
+        },
+        {
+          "src": "img/gallery/20110727_1assignment.webp",
+          "alt": "じゅう茶パッケージ"
+        },
+        {
+          "src": "img/gallery/20110727_1assignment02.webp",
+          "alt": "じゅう茶キャップ"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": [
+        "高校2年の課題。ペットボトル飲料のパッケージデザイン。",
+        "リンゴジュースとマスカット茶を混ぜたドリンクなので「じゅう茶」。紅茶が苦手な自分でも飲みやすくなればと考えた。実際に作って飲んだことはないので、味は分からない。"
+      ]
+    },
+    {
+      "id": "20110727_2assignment",
+      "title": "デッサン",
+      "date": "2011-07-27",
+      "images": [
+        {
+          "src": "img/gallery/20110727_2assignment.webp",
+          "alt": "デッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["高校2年の課題。木炭で描いた彫刻のデッサン。"]
+    },
+    {
+      "id": "20110728_1contest",
+      "title": "じょうろ",
+      "date": "2011-07-28",
+      "images": [
+        {
+          "src": "img/gallery/20110728_1contest.webp",
+          "alt": "じょうろ"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "おそらく高校2年の夏休みの宿題。",
+        "「未来の街」のようなテーマで、街の中に自然が溶け込んでいるイメージで描いた気がする。記憶はだいぶあやふや。"
+      ]
+    },
+    {
+      "id": "20110728_2contest",
+      "title": "牛",
+      "date": "2011-07-28",
+      "images": [
+        {
+          "src": "img/gallery/20110728_2contest.webp",
+          "alt": "牛"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "高校2年の夏休みの宿題。",
+        "テーマは「地球温暖化」。地球柄の牛が、緑がなくなって困っている様子を表した。"
+      ]
+    },
+    {
+      "id": "20110801_contest",
+      "title": "パズルの昔話",
+      "date": "2011-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20110801_contest.webp",
+          "alt": "パズルの昔話"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "高校2年の夏休みの宿題で、「シンデレラ」をテーマにした読書感想画。",
+        "昔のシンデレラには残酷な描写があるが、語り継がれるうちにやわらかい表現に変わっていった。その変化を表したかった気がする。",
+        "第23回 読書感想画中央コンクール入選。"
+      ]
+    },
+    {
+      "id": "20110912_contest",
+      "title": "へや",
+      "date": "2011-09-12",
+      "images": [
+        {
+          "src": "img/gallery/20110912_contest.webp",
+          "alt": "へや"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "高校2年の作品。第44回 笠間市民美術展覧会入選。",
+        "美術部の活動中に好きに描いていたA3サイズのイラストを、間に合わなかったコンクール課題として出した……という経緯だった気がする。中学校時代にも似た経験があるので、ある意味常習犯。"
+      ]
+    },
+    {
+      "id": "20111114_assignment",
+      "title": "カサビ",
+      "date": "2011-11-14",
+      "images": [
+        {
+          "src": "img/gallery/20111114_assignment.webp",
+          "alt": "カサビ表紙"
+        },
+        {
+          "src": "img/gallery/20111114_assignment01.webp",
+          "alt": "カサビ内容"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": [
+        "高校2年の課題。パンフレットの制作。",
+        "赤をテーマカラーに、笠間駅から笠間高等学校までの寄り道スポットを紹介するパンフレットにした。",
+        "表紙がイラスト寄りで内容が伝わりにくいが、中身の構成は悪くないと思う。"
+      ]
+    },
+    {
+      "id": "20111212_illust",
+      "title": "落書き",
+      "date": "2011-12-12",
+      "images": [
+        {
+          "src": "img/gallery/20111212_illust.webp",
+          "alt": "落書き"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "高校2年のときの落書き。",
+        "この頃はキャラクターのほかに、ケーキを描くのにハマっていた気がする。"
+      ]
+    },
+    {
+      "id": "20120101_assignment",
+      "title": "名刺",
+      "date": "2012-01-01",
+      "images": [
+        {
+          "src": "img/gallery/20120101_assignment.webp",
+          "alt": "名刺01"
+        },
+        {
+          "src": "img/gallery/20120101_assignment01.webp",
+          "alt": "名刺02"
+        },
+        {
+          "src": "img/gallery/20120101_assignment02.webp",
+          "alt": "名刺03"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": ["高校2年の課題。名刺の制作。"]
+    },
+    {
+      "id": "20120105_contest",
+      "title": "マスコット",
+      "date": "2012-01-05",
+      "images": [
+        {
+          "src": "img/gallery/20120105_contest.webp",
+          "alt": "マスコット"
+        }
+      ],
+      "tags": ["illustration", "character", "assignment"],
+      "description": [
+        "高校2年の課題。茨城県のゆるキャラ公募に応募した。",
+        "茨城県といえば納豆！と素直にデザインした。私は入選しなかったが、同級生の作品が見事入選し、採用された。"
+      ]
+    },
+    {
+      "id": "20120524_assignment",
+      "title": "着色デッサン",
+      "date": "2012-05-24",
+      "images": [
+        {
+          "src": "img/gallery/20120524_assignment.webp",
+          "alt": "着色デッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": [
+        "高校3年の課題。鉛筆と水彩で描いた着色デッサン。",
+        "講評で「紙風船はうまく描けている」と言われたのが記憶に残っている。"
+      ]
+    },
+    {
+      "id": "20120615_assignment",
+      "title": "イメージデッサン",
+      "date": "2012-06-15",
+      "images": [
+        {
+          "src": "img/gallery/20120615_assignment.webp",
+          "alt": "イメージデッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["高校3年の課題。鉛筆で描いたイメージデッサン。"]
+    },
+    {
+      "id": "20120701_illust",
+      "title": "子供",
+      "date": "2012-07-01",
+      "images": [
+        {
+          "src": "img/gallery/20120701_illust.webp",
+          "alt": "子供"
+        }
+      ],
+      "tags": ["illustration", "character"],
+      "description": [
+        "完全に趣味で描いた子どもたち。",
+        "何かのコンテストや課題に使えないかと思っていたが、結局どこにも出さなかった。"
+      ]
+    },
+    {
+      "id": "20120704_contest",
+      "title": "冒険",
+      "date": "2012-07-04",
+      "images": [
+        {
+          "src": "img/gallery/20120704_contest.webp",
+          "alt": "冒険"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": [
+        "まだ使い慣れていなかった Adobe Illustrator で描いたイラスト。"
+      ]
+    },
+    {
+      "id": "20120719_contest",
+      "title": "ご当地魔法少女",
+      "date": "2012-07-19",
+      "images": [
+        {
+          "src": "img/gallery/20120719_contest.webp",
+          "alt": "ご当地魔法少女01"
+        },
+        {
+          "src": "img/gallery/20120719_contest01.webp",
+          "alt": "ご当地魔法少女02"
+        }
+      ],
+      "tags": ["illustration", "character"],
+      "description": [
+        "「ご当地魔法少女」がテーマのイラストコンテストに応募した作品。"
+      ]
+    },
+    {
+      "id": "20120801_illust",
+      "title": "獏の夢",
+      "date": "2012-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20120801_illust.webp",
+          "alt": "獏の夢"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "高校3年のとき、部活中に描いたイラスト。",
+        "何かに応募した気もするが、入選はしなかった。"
+      ]
+    },
+    {
+      "id": "20120902_illust",
+      "title": "イラスト",
+      "date": "2012-09-02",
+      "images": [
+        {
+          "src": "img/gallery/20120902_illust.webp",
+          "alt": "イラスト"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": [
+        "デジタルイラストに慣れるために描いた作品。まだ不慣れな感じが強い。"
+      ]
+    },
+    {
+      "id": "20121009_illust",
+      "title": "もぐもぐ",
+      "date": "2012-10-09",
+      "images": [
+        {
+          "src": "img/gallery/20121009_illust.webp",
+          "alt": "もぐもぐ"
+        }
+      ],
+      "tags": ["illustration", "analog"],
+      "description": [
+        "趣味で描いたイラスト。気に入っていて、一時期SNSのアイコンにしていた。"
+      ]
+    },
+    {
+      "id": "20121213_assignment",
+      "title": "OUT",
+      "date": "2012-12-13",
+      "images": [
+        {
+          "src": "img/gallery/20121213_assignment.webp",
+          "alt": "OUTパッケージ"
+        },
+        {
+          "src": "img/gallery/20121213_assignment01.webp",
+          "alt": "OUTディスク"
+        },
+        {
+          "src": "img/gallery/20121213_assignment02.webp",
+          "alt": "OUTポスター"
+        },
+        {
+          "src": "img/gallery/20121213_assignment03.webp",
+          "alt": "OUT説明書表紙"
+        },
+        {
+          "src": "img/gallery/20121213_assignment04.pdf",
+          "alt": "OUT説明書"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": [
+        "高校の卒業制作。",
+        "架空のPSPゲームを考え、そのパッケージとポスターを制作した。",
+        "キャラクターやストーリーもざっくり考えていたが、実際にゲームとしては作っていない。"
+      ]
+    },
+    {
+      "id": "20130124_1assignment",
+      "title": "自画像",
+      "date": "2013-01-24",
+      "images": [
+        {
+          "src": "img/gallery/20130124_1assignment.webp",
+          "alt": "自画像"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["高校3年の課題。鉛筆で描いた自画像。"]
+    },
+    {
+      "id": "20130124_2assignment",
+      "title": "アニメ",
+      "date": "2013-01-24",
+      "images": [
+        {
+          "src": "img/gallery/20130124_2assignment.mp4",
+          "alt": "アニメ"
+        }
+      ],
+      "tags": ["assignment", "digital"],
+      "description": [
+        "高校3年の課題。Adobe Illustrator でアニメーションを作った。"
+      ]
+    },
+    {
+      "id": "20130429_fanart",
+      "title": "ボカロ",
+      "date": "2013-04-29",
+      "images": [
+        {
+          "src": "img/gallery/20130429_fanart.webp",
+          "alt": "ボカロ"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": [
+        "高校3年の終わりごろに描いたイラスト。",
+        "utml さんのボカロ曲「ひとつの国のリラ」をテーマに描いた。"
+      ],
+      "links": [
+        {
+          "url": "https://www.nicovideo.jp/watch/sm20307758",
+          "label": "MVを見る"
+        }
+      ]
+    },
+    {
+      "id": "20130801_fanart",
+      "title": "モンスターハンター",
+      "date": "2013-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20130801_fanart.webp",
+          "alt": "モンスターハンター"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": [
+        "専門学校1年のときのイラスト。友人のために「モンスターハンター」のモンスターを描いた。"
+      ],
+      "links": [
+        {
+          "url": "https://www.monsterhunter.com/ja/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20131221_fanart",
+      "title": "キャラクター",
+      "date": "2013-12-21",
+      "images": [
+        {
+          "src": "img/gallery/20131221_fanart.webp",
+          "alt": "キャラクター"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": [
+        "専門学校1年のときのイラスト。友人のオリジナルキャラクターを描かせてもらった。キャラクターの名前は聞き忘れてしまった。"
+      ]
+    },
+    {
+      "id": "20140615_assignment",
+      "title": "火・水・土・風",
+      "date": "2014-06-15",
+      "images": [
+        {
+          "src": "img/gallery/20140615_assignment.webp",
+          "alt": "火"
+        },
+        {
+          "src": "img/gallery/20140615_assignment01.webp",
+          "alt": "水"
+        },
+        {
+          "src": "img/gallery/20140615_assignment02.webp",
+          "alt": "土"
+        },
+        {
+          "src": "img/gallery/20140615_assignment03.webp",
+          "alt": "風"
+        }
+      ],
+      "tags": ["character", "assignment", "digital"],
+      "description": [
+        "専門学校2年の課題。4つの属性をテーマにしたキャラクターデザイン。"
+      ]
+    },
+    {
+      "id": "20141015_assignment",
+      "title": "ランディングページ",
+      "date": "2014-10-15",
+      "images": [
+        {
+          "src": "img/gallery/20141015_assignment.webp",
+          "alt": "ランディングページ"
+        }
+      ],
+      "tags": ["design", "assignment"],
+      "description": [
+        "専門学校2年の課題。好きなキャラクターを紹介するランディングページのデザイン。"
+      ]
+    },
+    {
+      "id": "20141104_assignment",
+      "title": "モンスター",
+      "date": "2014-11-04",
+      "images": [
+        {
+          "src": "img/gallery/20141104_assignment.webp",
+          "alt": "モンスター00"
+        },
+        {
+          "src": "img/gallery/20141104_assignment01.webp",
+          "alt": "モンスター01"
+        },
+        {
+          "src": "img/gallery/20141104_assignment02.webp",
+          "alt": "モンスター02"
+        },
+        {
+          "src": "img/gallery/20141104_assignment03.webp",
+          "alt": "モンスター03"
+        },
+        {
+          "src": "img/gallery/20141104_assignment04.webp",
+          "alt": "モンスター04"
+        },
+        {
+          "src": "img/gallery/20141104_assignment05.webp",
+          "alt": "モンスター05"
+        },
+        {
+          "src": "img/gallery/20141104_assignment06.webp",
+          "alt": "モンスター06"
+        },
+        {
+          "src": "img/gallery/20141104_assignment07.webp",
+          "alt": "モンスター07"
+        },
+        {
+          "src": "img/gallery/20141104_assignment08.webp",
+          "alt": "モンスター08"
+        },
+        {
+          "src": "img/gallery/20141104_assignment09.webp",
+          "alt": "モンスター09"
+        },
+        {
+          "src": "img/gallery/20141104_assignment10.webp",
+          "alt": "モンスター10"
+        },
+        {
+          "src": "img/gallery/20141104_assignment11.webp",
+          "alt": "モンスター11"
+        },
+        {
+          "src": "img/gallery/20141104_assignment12.webp",
+          "alt": "モンスター12"
+        },
+        {
+          "src": "img/gallery/20141104_assignment13.webp",
+          "alt": "モンスター13"
+        },
+        {
+          "src": "img/gallery/20141104_assignment14.webp",
+          "alt": "モンスター14"
+        },
+        {
+          "src": "img/gallery/20141104_assignment15.webp",
+          "alt": "モンスター15"
+        },
+        {
+          "src": "img/gallery/20141104_assignment16.webp",
+          "alt": "モンスター16"
+        },
+        {
+          "src": "img/gallery/20141104_assignment17.webp",
+          "alt": "モンスター17"
+        },
+        {
+          "src": "img/gallery/20141104_assignment18.webp",
+          "alt": "モンスター18"
+        },
+        {
+          "src": "img/gallery/20141104_assignment19.webp",
+          "alt": "モンスター19"
+        },
+        {
+          "src": "img/gallery/20141104_assignment20.webp",
+          "alt": "モンスター20"
+        },
+        {
+          "src": "img/gallery/20141104_assignment21.webp",
+          "alt": "モンスター21"
+        },
+        {
+          "src": "img/gallery/20141104_assignment22.webp",
+          "alt": "モンスター22"
+        },
+        {
+          "src": "img/gallery/20141104_assignment23.webp",
+          "alt": "モンスター23"
+        },
+        {
+          "src": "img/gallery/20141104_assignment24.webp",
+          "alt": "モンスター24"
+        },
+        {
+          "src": "img/gallery/20141104_assignment25.webp",
+          "alt": "モンスター25"
+        },
+        {
+          "src": "img/gallery/20141104_assignment26.webp",
+          "alt": "モンスター26"
+        },
+        {
+          "src": "img/gallery/20141104_assignment27.webp",
+          "alt": "モンスター27"
+        },
+        {
+          "src": "img/gallery/20141104_assignment28.webp",
+          "alt": "モンスター28"
+        },
+        {
+          "src": "img/gallery/20141104_assignment29.webp",
+          "alt": "モンスター29"
+        },
+        {
+          "src": "img/gallery/20141104_assignment30.webp",
+          "alt": "モンスター30"
+        },
+        {
+          "src": "img/gallery/20141104_assignment31.webp",
+          "alt": "モンスター31"
+        },
+        {
+          "src": "img/gallery/20141104_assignment32.webp",
+          "alt": "モンスター32"
+        }
+      ],
+      "tags": ["character", "assignment", "digital"],
+      "description": [
+        "専門学校2年の課題。オリジナルのモンスターを約30体描いた。"
+      ]
+    },
+    {
+      "id": "20141204_assignment",
+      "title": "井之頭公園",
+      "date": "2014-12-04",
+      "images": [
+        {
+          "src": "img/gallery/20141204_assignment.webp",
+          "alt": "井之頭公園トートバッグ"
+        },
+        {
+          "src": "img/gallery/20141204_assignment01.webp",
+          "alt": "井之頭公園"
+        },
+        {
+          "src": "img/gallery/20141204_assignment02.webp",
+          "alt": "井之頭公園"
+        }
+      ],
+      "tags": ["handmade", "assignment"],
+      "description": [
+        "専門学校2年の課題。新年の井の頭公園をテーマに、ポスターとトートバッグをデザインした。"
+      ]
+    },
+    {
+      "id": "20150407_handmade",
+      "title": "時計",
+      "date": "2015-04-07",
+      "images": [
+        {
+          "src": "img/gallery/20150407_handmade.webp",
+          "alt": "時計"
+        },
+        {
+          "src": "img/gallery/20150407_handmade01.webp",
+          "alt": "時計"
+        },
+        {
+          "src": "img/gallery/20150407_handmade02.webp",
+          "alt": "時計"
+        }
+      ],
+      "tags": ["handmade"],
+      "description": ["時計"]
+    },
+    {
+      "id": "20150515_assignment",
+      "title": "CD",
+      "date": "2015-05-15",
+      "images": [
+        {
+          "src": "img/gallery/20150515_assignment.webp",
+          "alt": "CD表紙"
+        },
+        {
+          "src": "img/gallery/20150515_assignment01.webp",
+          "alt": "CD写真01"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": [
+        "専門学生3年の課題。CDパッケージデザイン。",
+        "釣りをする時のBGMをイメージしてサカナクションの架空CDデザインをした。",
+        "プレイリストも考えたり開いたが、もう一つあったCDのポスターのデザインはできなかった。"
+      ]
+    },
+    {
+      "id": "20150526_assignment",
+      "title": "シッポ",
+      "date": "2015-05-26",
+      "images": [
+        {
+          "src": "img/gallery/20150526_assignment.webp",
+          "alt": "PCシッポ01"
+        },
+        {
+          "src": "img/gallery/20150526_assignment01.webp",
+          "alt": "PCシッポ02"
+        },
+        {
+          "src": "img/gallery/20150526_assignment02.webp",
+          "alt": "SPシッポ01"
+        },
+        {
+          "src": "img/gallery/20150526_assignment03.webp",
+          "alt": "SPシッポ02"
+        }
+      ],
+      "tags": ["web", "assignment"],
+      "description": [
+        "専門学校3年の課題。シッポをテーマにサイトデザインをした。"
+      ]
+    },
+    {
+      "id": "20150616_1assignment",
+      "title": "Tシャツ-アルマジロ",
+      "date": "2015-06-16",
+      "images": [
+        {
+          "src": "img/gallery/20150616_1assignment.webp",
+          "alt": "Tシャツ-アルマジロ"
+        },
+        {
+          "src": "img/gallery/20150616_1assignment01.webp",
+          "alt": "Tシャツ-アルマジロ（印刷前）"
+        }
+      ],
+      "tags": ["analog-mix", "print", "assignment"],
+      "description": [
+        "専門学校3年の課題。Tシャツのデザインを2枚作成したうちの1枚。",
+        "丸くなれるアルマジロが不思議に思い、丸くなれないアルマジロがびっくりしている様子のイラストで、アルマジロと記号を組み合わせたデザインにした。",
+        "個人的にとても気に入っている。"
+      ]
+    },
+    {
+      "id": "20150616_2assignment",
+      "title": "Tシャツ-変な動物",
+      "date": "2015-06-16",
+      "images": [
+        {
+          "src": "img/gallery/20150616_2assignment.webp",
+          "alt": "Tシャツ-変な動物"
+        },
+        {
+          "src": "img/gallery/20150616_2assignment01.webp",
+          "alt": "Tシャツ-変な動物（印刷前）"
+        }
+      ],
+      "tags": ["design", "print", "assignment"],
+      "description": ["Tシャツ-変な動物"]
+    },
+    {
+      "id": "20150829_illust",
+      "title": "鳥のチェス",
+      "date": "2015-08-29",
+      "images": [
+        {
+          "src": "img/gallery/20150829_illust.webp",
+          "alt": "鳥のチェス"
+        },
+        {
+          "src": "img/gallery/20150829_illust01.webp",
+          "alt": "ボード"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["鳥のチェス"]
+    },
+    {
+      "id": "20151228_2016newyear",
+      "title": "2016年賀状",
+      "date": "2015-12-28",
+      "images": [
+        {
+          "src": "img/gallery/20151228_2016newyear.webp",
+          "alt": "2016年賀状"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2016年賀状"]
+    },
+    {
+      "id": "20160215_portfolio",
+      "title": "ポートフォリオ",
+      "date": "2016-02-15",
+      "images": [
+        {
+          "src": "img/gallery/20160215_portfolio.pdf",
+          "alt": "ポートフォリオ"
+        }
+      ],
+      "tags": ["design", "print"],
+      "description": ["ポートフォリオ"]
+    },
+    {
+      "id": "20160625_portfolio",
+      "title": "ポートフォリオ",
+      "date": "2016-06-25",
+      "images": [
+        {
+          "src": "img/gallery/20160625_portfolio.pdf",
+          "alt": "ポートフォリオ"
+        }
+      ],
+      "tags": ["design", "print"],
+      "description": ["ポートフォリオ"]
+    },
+    {
+      "id": "20160806_fanart",
+      "title": "1人ロックショー",
+      "date": "2016-08-06",
+      "images": [
+        {
+          "src": "img/gallery/20160806_fanart.webp",
+          "alt": "1人ロックショー"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["1人ロックショー"],
+      "links": [
+        {
+          "url": "https://www.nicovideo.jp/watch/sm20396359",
+          "label": "MVを見る"
+        }
+      ]
+    },
+    {
+      "id": "20161215_2017newyear",
+      "title": "2017年賀状",
+      "date": "2016-12-15",
+      "images": [
+        {
+          "src": "img/gallery/20161215_2017newyear.webp",
+          "alt": "2017年賀状"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2017年賀状"]
+    },
+    {
+      "id": "20191205_portfolio",
+      "title": "ポートフォリオ",
+      "date": "2019-12-05",
+      "images": [
+        {
+          "src": "img/gallery/20191205_portfolio.pdf",
+          "alt": "ポートフォリオ"
+        }
+      ],
+      "tags": ["design", "print"],
+      "description": ["ポートフォリオ"]
+    },
+    {
+      "id": "20191209_2020newyear",
+      "title": "2020年賀状",
+      "date": "2019-12-09",
+      "images": [
+        {
+          "src": "img/gallery/20191209_2020newyear.webp",
+          "alt": "年賀状2020"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2020年賀状"]
+    },
+    {
+      "id": "20200212_illust",
+      "title": "イラスト",
+      "date": "2020-02-12",
+      "images": [
+        {
+          "src": "img/gallery/20200212_illust.webp",
+          "alt": "イラスト"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["イラスト"]
+    },
+    {
+      "id": "20200220_fanart",
+      "title": "BLEACH",
+      "date": "2020-02-20",
+      "images": [
+        {
+          "src": "img/gallery/20200220_fanart.webp",
+          "alt": "BLEACH01"
+        },
+        {
+          "src": "img/gallery/20200220_fanart01.webp",
+          "alt": "BLEACH02"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["BLEACH"],
+      "links": [
+        {
+          "url": "https://bleach-anime.com/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20200317_fanart",
+      "title": "BLEACH",
+      "date": "2020-03-17",
+      "images": [
+        {
+          "src": "img/gallery/20200317_fanart.webp",
+          "alt": "BLEACH"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["BLEACH"],
+      "links": [
+        {
+          "url": "https://bleach-anime.com/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20200501_design",
+      "title": "アイコン",
+      "date": "2020-05-01",
+      "images": [
+        {
+          "src": "img/gallery/20200501_design.webp",
+          "alt": "アイコン"
+        }
+      ],
+      "tags": ["design", "digital"],
+      "description": ["アイコン"]
+    },
+    {
+      "id": "20200511_illust",
+      "title": "イラスト",
+      "date": "2020-05-11",
+      "images": [
+        {
+          "src": "img/gallery/20200511_illust.webp",
+          "alt": "イラスト"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["イラスト"]
+    },
+    {
+      "id": "20200512_fanart",
+      "title": "二次創作",
+      "date": "2020-05-12",
+      "images": [
+        {
+          "src": "img/gallery/20200512_fanart.webp",
+          "alt": "二次創作"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["二次創作"]
+    },
+    {
+      "id": "20200519_fanart",
+      "title": "ツイステ",
+      "date": "2020-05-19",
+      "images": [
+        {
+          "src": "img/gallery/20200519_fanart.webp",
+          "alt": "ツイステ"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["ツイステ"],
+      "links": [
+        {
+          "url": "https://twisted-wonderland.aniplex.co.jp/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20200822_illust",
+      "title": "水着",
+      "date": "2020-08-22",
+      "images": [
+        {
+          "src": "img/gallery/20200822_illust.webp",
+          "alt": "水着"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["水着"]
+    },
+    {
+      "id": "20200830_fanart",
+      "title": "誕生日イラスト",
+      "date": "2020-08-30",
+      "images": [
+        {
+          "src": "img/gallery/20200830_fanart.webp",
+          "alt": "誕生日イラスト"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["誕生日イラスト"]
+    },
+    {
+      "id": "20200913_fanart",
+      "title": "ナイトマリン",
+      "date": "2020-09-13",
+      "images": [
+        {
+          "src": "img/gallery/20200913_fanart.webp",
+          "alt": "ナイトマリン"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["ナイトマリン"]
+    },
+    {
+      "id": "20200914_fanart",
+      "title": "文スト",
+      "date": "2020-09-14",
+      "images": [
+        {
+          "src": "img/gallery/20200914_fanart.webp",
+          "alt": "文スト"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["文スト"],
+      "links": [
+        {
+          "url": "https://bungo-stray-dogs.jp/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20200927_fanart",
+      "title": "AFK",
+      "date": "2020-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20200927_fanart.webp",
+          "alt": "AFK"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["AFK"],
+      "links": [
+        {
+          "url": "https://afk-jp.lilith.com/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20200929_illust",
+      "title": "イラスト",
+      "date": "2020-09-29",
+      "images": [
+        {
+          "src": "img/gallery/20200929_illust.webp",
+          "alt": "イラスト"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["イラスト"]
+    },
+    {
+      "id": "20201003_contest",
+      "title": "金魚ゴーレム",
+      "date": "2020-10-03",
+      "images": [
+        {
+          "src": "img/gallery/20201003_contest.webp",
+          "alt": "金魚ゴーレム"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["金魚ゴーレム"]
+    },
+    {
+      "id": "20230306_assignment",
+      "title": "CD2",
+      "date": "2023-03-06",
+      "images": [
+        {
+          "src": "img/gallery/20230306_assignment.webp",
+          "alt": "CD2"
+        },
+        {
+          "src": "img/gallery/20230306_assignment01.webp",
+          "alt": "CD2"
+        }
+      ],
+      "tags": ["design", "assignment"],
+      "description": ["CD2"]
+    },
+    {
+      "id": "20231123_fanart",
+      "title": "キルラキル",
+      "date": "2023-11-23",
+      "images": [
+        {
+          "src": "img/gallery/20231123_fanart.webp",
+          "alt": "キルラキル00"
+        },
+        {
+          "src": "img/gallery/20231123_fanart01.webp",
+          "alt": "キルラキル01"
+        },
+        {
+          "src": "img/gallery/20231123_fanart02.webp",
+          "alt": "キルラキル02"
+        },
+        {
+          "src": "img/gallery/20231123_fanart03.webp",
+          "alt": "キルラキル03"
+        },
+        {
+          "src": "img/gallery/20231123_fanart04.webp",
+          "alt": "キルラキル04"
+        },
+        {
+          "src": "img/gallery/20231123_fanart05.webp",
+          "alt": "キルラキル05"
+        },
+        {
+          "src": "img/gallery/20231123_fanart06.webp",
+          "alt": "キルラキル06"
+        },
+        {
+          "src": "img/gallery/20231123_fanart07.webp",
+          "alt": "キルラキル07"
+        },
+        {
+          "src": "img/gallery/20231123_fanart08.webp",
+          "alt": "キルラキル08"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["キルラキル"],
+      "links": [
+        {
+          "url": "https://www.kill-la-kill.jp/",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20250302_trpg-kuroyanagi-t",
+      "title": "畔柳隆道",
+      "date": "2025-03-02",
+      "images": [
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t01.webp",
+          "alt": "畔柳隆道（楽）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t02.webp",
+          "alt": "畔柳隆道（嬉）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t03.webp",
+          "alt": "畔柳隆道（泣）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t04.webp",
+          "alt": "畔柳隆道（困）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t05.webp",
+          "alt": "畔柳隆道（成功）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t06.webp",
+          "alt": "畔柳隆道（失敗）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t07.webp",
+          "alt": "畔柳隆道（クリティカル動画）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t08.webp",
+          "alt": "畔柳隆道（ファンブル動画）"
+        },
+        {
+          "src": "img/gallery/20250302_trpg-kuroyanagi-t.mp4",
+          "alt": "畔柳隆道（立ち絵）"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["畔柳隆道"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=kuroyanagi-t",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/yeUensQoEnGR/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20250317_trpg-hoshimitsu-y",
+      "title": "星光祐花",
+      "date": "2025-03-17",
+      "images": [
+        {
+          "src": "img/gallery/20250317_trpg-hoshimitsu-y.webp",
+          "alt": "星光祐花"
+        },
+        {
+          "src": "img/gallery/20250317_trpg-hoshimitsu-y01.webp",
+          "alt": "星光祐花"
+        },
+        {
+          "src": "img/gallery/20250317_trpg-hoshimitsu-y02.webp",
+          "alt": "星光祐花"
+        },
+        {
+          "src": "img/gallery/20250317_trpg-hoshimitsu-y.mp4",
+          "alt": "星光祐花"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["星光祐花"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=hoshimitsu-y",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/aYBmIRoWA5dG/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20250904_trpg-hajimeta-m",
+      "title": "始田祭",
+      "date": "2025-09-04",
+      "images": [
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m.webp",
+          "alt": "始田祭（戦闘）"
+        },
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m01.webp",
+          "alt": "始田祭（成功）"
+        },
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m02.webp",
+          "alt": "始田祭（失敗）"
+        },
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m03.webp",
+          "alt": "始田祭（クリティカル）"
+        },
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m04.webp",
+          "alt": "始田祭（ファンブル）"
+        },
+        {
+          "src": "img/gallery/20250904_trpg-hajimeta-m.mp4",
+          "alt": "始田祭（立ち絵）"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["始田祭"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=hajimeta-m",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/O8lxv-ON8Gy5/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20251016_trpg-ikazuki-a",
+      "title": "猪鹿月葵海",
+      "date": "2025-10-16",
+      "images": [
+        {
+          "src": "img/gallery/20251016_trpg-ikazuki-a.webp",
+          "alt": "猪鹿月葵海（通常）"
+        },
+        {
+          "src": "img/gallery/20251016_trpg-ikazuki-a01.webp",
+          "alt": "猪鹿月葵海（コスプレ）"
+        },
+        {
+          "src": "img/gallery/20251016_trpg-ikazuki-a.mp4",
+          "alt": "猪鹿月葵海"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["猪鹿月葵海"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=ikazuki-a",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/aaylKGgs7q3Z/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20260103_1design",
+      "title": "2026アイコン（アップ）",
+      "date": "2026-01-03",
+      "images": [
+        {
+          "src": "img/gallery/20260103_1design.webp",
+          "alt": "2026アイコンアップ（父）"
+        },
+        {
+          "src": "img/gallery/20260103_1design01.webp",
+          "alt": "2026アイコンアップ（母）"
+        },
+        {
+          "src": "img/gallery/20260103_1design02.webp",
+          "alt": "2026アイコンアップ（姉）"
+        },
+        {
+          "src": "img/gallery/20260103_1design03.webp",
+          "alt": "2026アイコンアップ（弟）"
+        }
+      ],
+      "tags": ["design", "digital"],
+      "description": ["2026アイコン（アップ）"]
+    },
+    {
+      "id": "20260103_2026newyear",
+      "title": "2026年賀状",
+      "date": "2026-01-03",
+      "images": [
+        {
+          "src": "img/gallery/20260103_2026newyear.webp",
+          "alt": "2026年賀状（投稿用）"
+        },
+        {
+          "src": "img/gallery/20260103_2026newyear01.webp",
+          "alt": "2026年賀状ラフ01"
+        },
+        {
+          "src": "img/gallery/20260103_2026newyear02.webp",
+          "alt": "2026年賀状ラフ02"
+        },
+        {
+          "src": "img/gallery/20260103_2026newyear03.webp",
+          "alt": "2026年賀状ラフ03"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2026年賀状"]
+    },
+    {
+      "id": "20260103_2design",
+      "title": "2026アイコン（全身）",
+      "date": "2026-01-03",
+      "images": [
+        {
+          "src": "img/gallery/20260103_2design.webp",
+          "alt": "2026アイコン全身（父）"
+        },
+        {
+          "src": "img/gallery/20260103_2design01.webp",
+          "alt": "2026アイコン全身（母）"
+        },
+        {
+          "src": "img/gallery/20260103_2design02.webp",
+          "alt": "2026アイコン全身（姉）"
+        },
+        {
+          "src": "img/gallery/20260103_2design03.webp",
+          "alt": "2026アイコン全身（弟）"
+        }
+      ],
+      "tags": ["design", "digital"],
+      "description": ["2026アイコン（全身）"]
+    },
+    {
+      "id": "20260111_trpg-iboshi-r",
+      "title": "違星諒芽",
+      "date": "2026-01-11",
+      "images": [
+        {
+          "src": "img/gallery/20260111_trpg-iboshi-r.webp",
+          "alt": "違星諒芽（ナース）"
+        },
+        {
+          "src": "img/gallery/20260111_trpg-iboshi-r.mp4",
+          "alt": "違星諒芽（ナース）"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["違星諒芽"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=iboshi-r",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/U4bCJInxJavr/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20260130_trpg-mizunoe-m",
+      "title": "水之江廻",
+      "date": "2026-01-30",
+      "images": [
+        {
+          "src": "img/gallery/20260130_trpg-mizunoe-m.webp",
+          "alt": "水之江廻"
+        },
+        {
+          "src": "img/gallery/20260130_trpg-mizunoe-m.mp4",
+          "alt": "水之江廻"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["水之江廻"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=mizunoe-m",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/Z6ql1-i1uMJE/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20260414_trpg-nonoyama-s",
+      "title": "野之山千山",
+      "date": "2026-04-14",
+      "images": [
+        {
+          "src": "img/gallery/20260414_trpg-nonoyama-s.webp",
+          "alt": "野之山千山（狸）"
+        },
+        {
+          "src": "img/gallery/20260414_trpg-nonoyama-s01.webp",
+          "alt": "野之山千山（人）"
+        },
+        {
+          "src": "img/gallery/20260414_trpg-nonoyama-s.mp4",
+          "alt": "野之山千山"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["野之山千山"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=nonoyama-s",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/m3lxPvOl6RlD/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20260503_1design",
+      "title": "ワンディスシール",
+      "date": "2026-05-03",
+      "images": [
+        {
+          "src": "img/gallery/20260503_1design.webp",
+          "alt": "ワンディスシール01"
+        },
+        {
+          "src": "img/gallery/20260503_1design01.webp",
+          "alt": "ワンディスシール02"
+        }
+      ],
+      "tags": ["design", "print"],
+      "description": ["ワンディスシール"]
+    },
+    {
+      "id": "20260503_2design",
+      "title": "ワンディス証明写真",
+      "date": "2026-05-03",
+      "images": [
+        {
+          "src": "img/gallery/20260503_2design.webp",
+          "alt": "ワンディス証明写真（いーくん）"
+        },
+        {
+          "src": "img/gallery/20260503_2design01.webp",
+          "alt": "ワンディス証明写真（はじめ）"
+        },
+        {
+          "src": "img/gallery/20260503_2design02.webp",
+          "alt": "ワンディス証明写真（はるち）"
+        },
+        {
+          "src": "img/gallery/20260503_2design03.webp",
+          "alt": "ワンディス証明写真（ぼっさん）"
+        }
+      ],
+      "tags": ["illustration", "character", "design"],
+      "description": ["ワンディス証明写真"]
+    },
+    {
+      "id": "20260712_trpg-npc",
+      "title": "お宝捜索大探検_おじいちゃん",
+      "date": "2026-07-12",
+      "images": [
+        {
+          "src": "img/gallery/20260712_trpg-npc.webp",
+          "alt": "お宝捜索大探検_おじいちゃん室内通常"
+        },
+        {
+          "src": "img/gallery/20260712_trpg-npc01.webp",
+          "alt": "お宝捜索大探検_おじいちゃん室内シリアス"
+        },
+        {
+          "src": "img/gallery/20260712_trpg-npc02.webp",
+          "alt": "お宝捜索大探検_おじいちゃん室内酔っ払い"
+        },
+        {
+          "src": "img/gallery/20260712_trpg-npc03.webp",
+          "alt": "お宝捜索大探検_おじいちゃん仕事着春夏"
+        },
+        {
+          "src": "img/gallery/20260712_trpg-npc04.webp",
+          "alt": "お宝捜索大探検_おじいちゃん仕事着秋冬"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["お宝捜索大探検_おじいちゃん"],
+      "links": [
+        {
+          "url": "https://sasamoya.booth.pm/items/8627433",
+          "label": "シナリオへ"
+        }
+      ]
+    },
+    {
+      "id": "20260903_design",
+      "title": "ゆきのぞコースター",
+      "date": "2026-09-03",
+      "images": [
+        {
+          "src": "img/gallery/20260903_design.mp4",
+          "alt": "ゆきのぞコースター"
+        }
+      ],
+      "tags": ["handmade", "design"],
+      "description": ["ゆきのぞコースター"]
+    },
+    {
+      "id": "20260915_trpg-poireau-vg",
+      "title": "ポワワ",
+      "date": "2026-09-15",
+      "images": [
+        {
+          "src": "img/gallery/20260915_trpg-poireau-vg.webp",
+          "alt": "ポワワ（梅雨時期）"
+        },
+        {
+          "src": "img/gallery/20260915_trpg-poireau-vg.mp4",
+          "alt": "ポワワ（梅雨時期）"
+        }
+      ],
+      "tags": ["illustration", "character", "digital"],
+      "description": ["ポワワ"],
+      "links": [
+        {
+          "url": "trpg-character.html?id=poireau-vg",
+          "label": "詳しく見る"
+        },
+        {
+          "url": "https://charash.jp/view/feWc57IS7FDF/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20200502_game",
+      "title": "お化け飼育中",
+      "date": "2020-05-02",
+      "images": [
+        {
+          "src": "img/gallery/20200502_game.webp",
+          "alt": "お化け育成中"
+        },
+        {
+          "src": "img/gallery/20200502_game04.webp",
+          "alt": "死神"
+        },
+        {
+          "src": "img/gallery/20200502_game01.mp4",
+          "alt": "一つ目小僧"
+        },
+        {
+          "src": "img/gallery/20200502_game02.mp4",
+          "alt": "悪魔"
+        },
+        {
+          "src": "img/gallery/20200502_game03.mp4",
+          "alt": "メデューサ"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["お化け飼育中"],
+      "links": [
+        {
+          "url": "https://novelgame.jp/games/show/3236",
+          "label": "詳しく見る"
+        }
+      ]
+    },
+    {
+      "id": "20200917_fanart",
+      "title": "AFK",
+      "date": "2020-09-17",
+      "images": [
+        {
+          "src": "img/gallery/20200917_fanart.webp",
+          "alt": "AFK"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["AFK"]
+    },
+    {
+      "id": "20210114_illust",
+      "title": "セベク",
+      "date": "2021-01-14",
+      "images": [
+        {
+          "src": "img/gallery/20210114_illust.webp",
+          "alt": "イラスト3"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["セベク"]
+    },
+    {
+      "id": "20210218_illust",
+      "title": "馬",
+      "date": "2021-02-18",
+      "images": [
+        {
+          "src": "img/gallery/20210218_illust.webp",
+          "alt": "馬"
+        }
+      ],
+      "tags": ["design", "work", "digital"],
+      "description": ["馬"]
+    },
+    {
+      "id": "20210308_illust",
+      "title": "狛犬",
+      "date": "2021-03-08",
+      "images": [
+        {
+          "src": "img/gallery/20210308_illust.webp",
+          "alt": "狛犬2"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["狛犬"]
+    },
+    {
+      "id": "20210405_illust",
+      "title": "絵文字",
+      "date": "2021-04-05",
+      "images": [
+        {
+          "src": "img/gallery/20210405_illust.webp",
+          "alt": "絵文字キャラデザ"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["絵文字"]
+    },
+    {
+      "id": "20210418_illust",
+      "title": "2021ハロウィン",
+      "date": "2021-04-18",
+      "images": [
+        {
+          "src": "img/gallery/20210418_illust.webp",
+          "alt": "腕耳足耳"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["2021ハロウィン"]
+    },
+    {
+      "id": "20210504_illust",
+      "title": "龍",
+      "date": "2021-05-04",
+      "images": [
+        {
+          "src": "img/gallery/20210504_illust.webp",
+          "alt": "龍"
+        },
+        {
+          "src": "img/gallery/20210504_illust01.webp",
+          "alt": "龍2"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["龍"]
+    },
+    {
+      "id": "20210523_illust",
+      "title": "ゾンビ",
+      "date": "2021-05-23",
+      "images": [
+        {
+          "src": "img/gallery/20210523_illust.webp",
+          "alt": "ゾンビ"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["ゾンビ"]
+    },
+    {
+      "id": "20210616_illust",
+      "title": "不思議の国のアリス",
+      "date": "2021-06-16",
+      "images": [
+        {
+          "src": "img/gallery/20210616_illust.webp",
+          "alt": "アリス"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["不思議の国のアリス"]
+    },
+    {
+      "id": "20210704_trpg-shimon-i",
+      "title": "紫門 いつき",
+      "date": "2021-07-04",
+      "images": [
+        {
+          "src": "img/gallery/20210704_trpg-shimon-i.webp",
+          "alt": "紫門いつき2"
+        },
+        {
+          "src": "img/gallery/20210704_trpg-shimon-i01.webp",
+          "alt": "紫門いつき 私服"
+        },
+        {
+          "src": "img/gallery/20210704_trpg-shimon-i02.webp",
+          "alt": "紫門いつき 仕事服"
+        },
+        {
+          "src": "img/gallery/20210704_trpg-shimon-i03.webp",
+          "alt": "紫門いつき ヘルメット"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["紫門 いつき"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/gMVMapfOTsor/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20210717_illust",
+      "title": "2022ハロウィン",
+      "date": "2021-07-17",
+      "images": [
+        {
+          "src": "img/gallery/20210717_illust.webp",
+          "alt": "骨角のイメージ"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["2022ハロウィン"]
+    },
+    {
+      "id": "20220320_game",
+      "title": "没ゲーム",
+      "date": "2022-03-20",
+      "images": [
+        {
+          "src": "img/gallery/20220320_game.gif",
+          "alt": "姉怪物アニメ"
+        },
+        {
+          "src": "img/gallery/20220320_game01.gif",
+          "alt": "姉怪物アニメ2"
+        },
+        {
+          "src": "img/gallery/20220320_game02.webp",
+          "alt": "追いかけまわされるゲーム（挫折） 禁忌の森素材作成 キャラマス4×3"
+        },
+        {
+          "src": "img/gallery/20220320_game03.webp",
+          "alt": "追いかけまわされるゲーム（挫折） 禁忌の森素材作成 キャラマス約3×2"
+        },
+        {
+          "src": "img/gallery/20220320_game04.webp",
+          "alt": "カラーラフ 摩耶"
+        },
+        {
+          "src": "img/gallery/20220320_game05.webp",
+          "alt": "カラーラフ 真一"
+        },
+        {
+          "src": "img/gallery/20220320_game06.webp",
+          "alt": "カラーラフ 明日香"
+        },
+        {
+          "src": "img/gallery/20220320_game07.webp",
+          "alt": "カラーラフ 化け物化した摩耶"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["没ゲーム"]
+    },
+    {
+      "id": "20211109_trpg-sikakura-m",
+      "title": "鹿倉 美穂",
+      "date": "2021-11-09",
+      "images": [
+        {
+          "src": "img/gallery/20211109_trpg-sikakura-m.webp",
+          "alt": "鹿倉 立ち絵"
+        },
+        {
+          "src": "img/gallery/20211109_trpg-sikakura-m01.webp",
+          "alt": "鹿倉"
+        },
+        {
+          "src": "img/gallery/20211109_trpg-sikakura-m02.webp",
+          "alt": "鹿倉 帽子メガネなし"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["鹿倉 美穂"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/FvbEJoobqRlA/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20211204_2022newyear",
+      "title": "2022年賀状",
+      "date": "2021-12-04",
+      "images": [
+        {
+          "src": "img/gallery/20211204_2022newyear.webp",
+          "alt": "2022年年賀状"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2022年賀状"]
+    },
+    {
+      "id": "20220101_trpg-okazaki-r",
+      "title": "岡崎 琉晟",
+      "date": "2022-01-01",
+      "images": [
+        {
+          "src": "img/gallery/20220101_trpg-okazaki-r.webp",
+          "alt": "岡崎琉晟 カラー"
+        },
+        {
+          "src": "img/gallery/20220101_trpg-okazaki-r01.webp",
+          "alt": "岡崎琉晟 眼鏡なし"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["岡崎 琉晟"]
+    },
+    {
+      "id": "20220219_trpg-matsuyama-h",
+      "title": "松山 一",
+      "date": "2022-02-19",
+      "images": [
+        {
+          "src": "img/gallery/20220219_trpg-matsuyama-h.webp",
+          "alt": "松山一 背景あり"
+        },
+        {
+          "src": "img/gallery/20220219_trpg-matsuyama-h01.webp",
+          "alt": "松山一 背景透過"
+        },
+        {
+          "src": "img/gallery/20220219_trpg-matsuyama-h02.webp",
+          "alt": "パーカーロゴ"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["松山 一"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20220224_illust",
+      "title": "猫の日",
+      "date": "2022-02-24",
+      "images": [
+        {
+          "src": "img/gallery/20220224_illust.webp",
+          "alt": "猫の日"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["猫の日"]
+    },
+    {
+      "id": "20220504_trpg-yadav-v",
+      "title": "ラヴィさん",
+      "date": "2022-05-04",
+      "images": [
+        {
+          "src": "img/gallery/20220504_trpg-yadav-v.webp",
+          "alt": "ヴィラット"
+        },
+        {
+          "src": "img/gallery/20220504_trpg-yadav-v01.webp",
+          "alt": "ラヴィ1"
+        },
+        {
+          "src": "img/gallery/20220504_trpg-yadav-v02.webp",
+          "alt": "ラヴィ2"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["ラヴィさん"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/dzTIhqz-A8AI/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20220825_trpg-takinami-t",
+      "title": "滝波多 佳子",
+      "date": "2022-08-25",
+      "images": [
+        {
+          "src": "img/gallery/20220825_trpg-takinami-t.webp",
+          "alt": "滝波多佳子 立ち絵"
+        },
+        {
+          "src": "img/gallery/20220825_trpg-takinami-t01.webp",
+          "alt": "滝波多佳子 差分"
+        },
+        {
+          "src": "img/gallery/20220825_trpg-takinami-t02.webp",
+          "alt": "滝波多佳子 遺影"
+        },
+        {
+          "src": "img/gallery/20220825_trpg-takinami-t03.webp",
+          "alt": "滝波多佳子 ステッカー"
+        },
+        {
+          "src": "img/gallery/20220825_trpg-takinami-t04.webp",
+          "alt": "翼ステッカー"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["滝波多 佳子"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/wNMdA3dcvr3d/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20220914_trpg-doteuchi-n",
+      "title": "土手内 薺",
+      "date": "2022-09-14",
+      "images": [
+        {
+          "src": "img/gallery/20220914_trpg-doteuchi-n.webp",
+          "alt": "土手内薺 2"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["土手内 薺"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/CdJCs51YlY1-/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20220915_trpg-doteuchi-n",
+      "title": "土手内 薺（南国）",
+      "date": "2022-09-15",
+      "images": [
+        {
+          "src": "img/gallery/20220915_trpg-doteuchi-n.webp",
+          "alt": "土手内 南国"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["土手内 薺（南国）"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/CdJCs51YlY1-/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20221110_trpg-ravi",
+      "title": "ラヴィさん（仕事着）",
+      "date": "2022-11-10",
+      "images": [
+        {
+          "src": "img/gallery/20221110_trpg-ravi.webp",
+          "alt": "ラヴィ 仕事着"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["ラヴィさん（仕事着）"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/dzTIhqz-A8AI/emoklore",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20221124_trpg-matsuyama-h",
+      "title": "松山一（うさ耳）",
+      "date": "2022-11-24",
+      "images": [
+        {
+          "src": "img/gallery/20221124_trpg-matsuyama-h.webp",
+          "alt": "松山一（うさ耳あり）"
+        },
+        {
+          "src": "img/gallery/20221124_trpg-matsuyama-h01.webp",
+          "alt": "松山一（うさ耳なし）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["松山一（うさ耳）"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20221208_trpg-kuroyanagi-t",
+      "title": "畔柳 隆道",
+      "date": "2022-12-08",
+      "images": [
+        {
+          "src": "img/gallery/20221208_trpg-kuroyanagi-t.webp",
+          "alt": "畔柳隆道 椅子あり"
+        },
+        {
+          "src": "img/gallery/20221208_trpg-kuroyanagi-t01.webp",
+          "alt": "畔柳隆道 椅子なし"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["畔柳 隆道"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/yeUensQoEnGR/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20221231_2023newyear",
+      "title": "2023年賀状",
+      "date": "2022-12-31",
+      "images": [
+        {
+          "src": "img/gallery/20221231_2023newyear.webp",
+          "alt": "2023年年賀状（住所なし）"
+        },
+        {
+          "src": "img/gallery/20221231_2023newyear01.webp",
+          "alt": "2023年年賀状2"
+        },
+        {
+          "src": "img/gallery/20221231_2023newyear02.webp",
+          "alt": "2023年年賀状 ラフ１"
+        },
+        {
+          "src": "img/gallery/20221231_2023newyear03.webp",
+          "alt": "2023年年賀状 ラフ２"
+        },
+        {
+          "src": "img/gallery/20221231_2023newyear04.webp",
+          "alt": "2023年年賀状 ラフ３"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2023年賀状"]
+    },
+    {
+      "id": "20221231_trpg-matsuyama-h",
+      "title": "松山一（縛り）",
+      "date": "2022-12-31",
+      "images": [
+        {
+          "src": "img/gallery/20221231_trpg-matsuyama-h.webp",
+          "alt": "松山一（縛り）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["松山一（縛り）"]
+    },
+    {
+      "id": "20230102_2023greeting",
+      "title": "2023寒中見舞い",
+      "date": "2023-01-02",
+      "images": [
+        {
+          "src": "img/gallery/20230102_2023greeting.webp",
+          "alt": "2023寒中見舞い"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2023寒中見舞い"]
+    },
+    {
+      "id": "20230218_trpg-matsuyama-h",
+      "title": "松山一（水着）",
+      "date": "2023-02-18",
+      "images": [
+        {
+          "src": "img/gallery/20230218_trpg-matsuyama-h.webp",
+          "alt": "松山一（水着）"
+        },
+        {
+          "src": "img/gallery/20230218_trpg-matsuyama-h.mp4",
+          "alt": "松山一（水着）（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["松山一（水着）"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20230311_trpg-tanaka-s",
+      "title": "田中 さち子",
+      "date": "2023-03-11",
+      "images": [
+        {
+          "src": "img/gallery/20230311_trpg-tanaka-s.webp",
+          "alt": "田中さち子"
+        },
+        {
+          "src": "img/gallery/20230311_trpg-tanaka-s01.webp",
+          "alt": "さち子とバイク"
+        },
+        {
+          "src": "img/gallery/20230311_trpg-tanaka-s.mp4",
+          "alt": "田中さち子（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["田中 さち子"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/qMoQzfJijYUR/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20230325_trpg-fukuyama-n",
+      "title": "福山 直樹",
+      "date": "2023-03-25",
+      "images": [
+        {
+          "src": "img/gallery/20230325_trpg-fukuyama-n.webp",
+          "alt": "福山 直樹"
+        },
+        {
+          "src": "img/gallery/20230325_trpg-fukuyama-n01.webp",
+          "alt": "福山 直樹 名前付き"
+        },
+        {
+          "src": "img/gallery/20230325_trpg-fukuyama-n02.webp",
+          "alt": "校章"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["福山 直樹"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/uHhpSDy787Yw/emoklore",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20230404_design",
+      "title": "自陣コースター",
+      "date": "2023-04-04",
+      "images": [
+        {
+          "src": "img/gallery/20230404_design.webp",
+          "alt": "旅館コースター（鹿倉）"
+        },
+        {
+          "src": "img/gallery/20230404_design01.webp",
+          "alt": "旅館コースター（鹿倉） キャラのみ"
+        },
+        {
+          "src": "img/gallery/20230404_design02.webp",
+          "alt": "壬生コースター"
+        },
+        {
+          "src": "img/gallery/20230404_design03.webp",
+          "alt": "旅館コースターー（漆山）"
+        },
+        {
+          "src": "img/gallery/20230404_design04.webp",
+          "alt": "コースター"
+        },
+        {
+          "src": "img/gallery/20230404_design.mp4",
+          "alt": "旅館コースター（鹿倉）（タイムラプス）"
+        }
+      ],
+      "tags": ["design", "print", "trpg"],
+      "description": ["自陣コースター"]
+    },
+    {
+      "id": "20230430_trpg-chikami-m",
+      "title": "千頭 学",
+      "date": "2023-04-30",
+      "images": [
+        {
+          "src": "img/gallery/20230430_trpg-chikami-m.webp",
+          "alt": "千頭学 2"
+        },
+        {
+          "src": "img/gallery/20230430_trpg-chikami-m.mp4",
+          "alt": "千頭学（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["千頭 学"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/QOCETWDl5SiM/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20230624_illust",
+      "title": "あじさい",
+      "date": "2023-06-24",
+      "images": [
+        {
+          "src": "img/gallery/20230624_illust.webp",
+          "alt": "あじさい"
+        }
+      ],
+      "tags": ["illustration", "work", "digital"],
+      "description": ["あじさい"]
+    },
+    {
+      "id": "20230629_trpg-poireau-vg",
+      "title": "ポワワ",
+      "date": "2023-06-29",
+      "images": [
+        {
+          "src": "img/gallery/20230629_trpg-poireau-vg.webp",
+          "alt": "ポワワ"
+        },
+        {
+          "src": "img/gallery/20230629_trpg-poireau-vg01.webp",
+          "alt": "ポワワディスプレイ"
+        },
+        {
+          "src": "img/gallery/20230629_trpg-poireau-vg.mp4",
+          "alt": "ポワワ（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["ポワワ"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/feWc57IS7FDF/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20230810_trpg-hugh-m",
+      "title": "マンス",
+      "date": "2023-08-10",
+      "images": [
+        {
+          "src": "img/gallery/20230810_trpg-hugh-m.webp",
+          "alt": "マンス"
+        },
+        {
+          "src": "img/gallery/20230810_trpg-hugh-m.mp4",
+          "alt": "マンス（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["マンス"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/rGFUdU8t37UA/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20231007_fanart",
+      "title": "AFK企画イラスト",
+      "date": "2023-10-07",
+      "images": [
+        {
+          "src": "img/gallery/20231007_fanart.webp",
+          "alt": "AFK企画イラスト"
+        },
+        {
+          "src": "img/gallery/20231007_fanart.mp4",
+          "alt": "AFK企画イラスト（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["AFK企画イラスト"]
+    },
+    {
+      "id": "20231022_illust",
+      "title": "落書き",
+      "date": "2023-10-22",
+      "images": [
+        {
+          "src": "img/gallery/20231022_illust.webp",
+          "alt": "グラトニー落書き2"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["落書き"]
+    },
+    {
+      "id": "20231117_trpg-funatsuki-j",
+      "title": "船着 人",
+      "date": "2023-11-17",
+      "images": [
+        {
+          "src": "img/gallery/20231117_trpg-funatsuki-j.webp",
+          "alt": "船着人"
+        },
+        {
+          "src": "img/gallery/20231117_trpg-funatsuki-j01.webp",
+          "alt": "船着人差分困"
+        },
+        {
+          "src": "img/gallery/20231117_trpg-funatsuki-j02.webp",
+          "alt": "船着人差分笑"
+        },
+        {
+          "src": "img/gallery/20231117_trpg-funatsuki-j.mp4",
+          "alt": "船着人（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["船着 人"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/O2wazkw3645U/emoklore",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20231127_fanart",
+      "title": "エンおじ",
+      "date": "2023-11-27",
+      "images": [
+        {
+          "src": "img/gallery/20231127_fanart.webp",
+          "alt": "エンおじうちわ01"
+        },
+        {
+          "src": "img/gallery/20231127_fanart01.webp",
+          "alt": "エンおじグッズ"
+        },
+        {
+          "src": "img/gallery/20231127_fanart02.webp",
+          "alt": "エンおじグッズ p2"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["エンおじ"]
+    },
+    {
+      "id": "20231210_handmade",
+      "title": "蛙マカロン",
+      "date": "2023-12-10",
+      "images": [
+        {
+          "src": "img/gallery/20231210_handmade.webp",
+          "alt": "蛙マカロン01"
+        },
+        {
+          "src": "img/gallery/20231210_handmade01.webp",
+          "alt": "蛙マカロン02"
+        },
+        {
+          "src": "img/gallery/20231210_handmade02.webp",
+          "alt": "蛙マカロン03"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["蛙マカロン"]
+    },
+    {
+      "id": "20231230_2024newyear",
+      "title": "2024年賀状",
+      "date": "2023-12-30",
+      "images": [
+        {
+          "src": "img/gallery/20231230_2024newyear.webp",
+          "alt": "2024年賀状（SNS用） 濃い"
+        },
+        {
+          "src": "img/gallery/20231230_2024newyear.mp4",
+          "alt": "2024年賀状（タイムラプス）"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2024年賀状"]
+    },
+    {
+      "id": "20240107_trpg-matsuyama-h",
+      "title": "松山 一（トナカイ）",
+      "date": "2024-01-07",
+      "images": [
+        {
+          "src": "img/gallery/20240107_trpg-matsuyama-h.webp",
+          "alt": "松山一（トナカイ）"
+        },
+        {
+          "src": "img/gallery/20240107_trpg-matsuyama-h.mp4",
+          "alt": "松山一（トナカイ）（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["松山 一（トナカイ）"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/kfEnHtE7fXIw/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240114_trpg-matsuyama-h",
+      "title": "サキュバスな松",
+      "date": "2024-01-14",
+      "images": [
+        {
+          "src": "img/gallery/20240114_trpg-matsuyama-h.webp",
+          "alt": "松（サキュバス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["サキュバスな松"]
+    },
+    {
+      "id": "20240223_trpg-iboshi-r",
+      "title": "違星 諒芽",
+      "date": "2024-02-23",
+      "images": [
+        {
+          "src": "img/gallery/20240223_trpg-iboshi-r.webp",
+          "alt": "違星諒芽"
+        },
+        {
+          "src": "img/gallery/20240223_trpg-iboshi-r01.webp",
+          "alt": "違星 諒芽"
+        },
+        {
+          "src": "img/gallery/20240223_trpg-iboshi-r.mp4",
+          "alt": "違星諒芽（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["違星 諒芽"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/U4bCJInxJavr/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240407_trpg-saga-h",
+      "title": "嵯蛾 知万",
+      "date": "2024-04-07",
+      "images": [
+        {
+          "src": "img/gallery/20240407_trpg-saga-h.webp",
+          "alt": "嵯蛾知万"
+        },
+        {
+          "src": "img/gallery/20240407_trpg-saga-h.mp4",
+          "alt": "嵯蛾知万（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["嵯蛾 知万"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/znD68aTgIA4h/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240410_illust",
+      "title": "上戸 丸",
+      "date": "2024-04-10",
+      "images": [
+        {
+          "src": "img/gallery/20240410_illust.webp",
+          "alt": "上部丸"
+        },
+        {
+          "src": "img/gallery/20240410_illust.mp4",
+          "alt": "上部丸（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["上戸 丸"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/CoqJifozYtmk/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240411_illust",
+      "title": "下戸 角",
+      "date": "2024-04-11",
+      "images": [
+        {
+          "src": "img/gallery/20240411_illust.webp",
+          "alt": "上部角"
+        },
+        {
+          "src": "img/gallery/20240411_illust.mp4",
+          "alt": "上部角（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["下戸 角"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/miv0nJ7LHMdh/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240429_trpg-nakaema-a",
+      "title": "仲栄真 あや",
+      "date": "2024-04-29",
+      "images": [
+        {
+          "src": "img/gallery/20240429_trpg-nakaema-a.webp",
+          "alt": "仲栄真あや"
+        },
+        {
+          "src": "img/gallery/20240429_trpg-nakaema-a.mp4",
+          "alt": "仲栄真あや（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["仲栄真 あや"],
+      "links": [
+        {
+          "url": "https://charash.jp/view/cqlViVNOctmE/coc6",
+          "label": "キャラッシュへ"
+        }
+      ]
+    },
+    {
+      "id": "20240609_illust",
+      "title": "白い夢・黒い宇宙",
+      "date": "2024-06-09",
+      "images": [
+        {
+          "src": "img/gallery/20240609_illust.webp",
+          "alt": "白い夢"
+        },
+        {
+          "src": "img/gallery/20240609_illust01.webp",
+          "alt": "黒い宇宙"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["白い夢・黒い宇宙"]
+    },
+    {
+      "id": "20240624_trpg-komaya-k",
+      "title": "駒谷華美",
+      "date": "2024-06-24",
+      "images": [
+        {
+          "src": "img/gallery/20240624_trpg-komaya-k.webp",
+          "alt": "駒谷華美"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["駒谷華美"]
+    },
+    {
+      "id": "20241007_handmade",
+      "title": "レジン作品",
+      "date": "2024-10-07",
+      "images": [
+        {
+          "src": "img/gallery/20241007_handmade.webp",
+          "alt": "レジン作品"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["レジン作品"]
+    },
+    {
+      "id": "20241206_2025newyear",
+      "title": "2025年賀状",
+      "date": "2024-12-06",
+      "images": [
+        {
+          "src": "img/gallery/20241206_2025newyear.webp",
+          "alt": "2025年賀状 朱肉色（投稿用）"
+        },
+        {
+          "src": "img/gallery/20241206_2025newyear01.webp",
+          "alt": "2025年賀状 ボツ1"
+        },
+        {
+          "src": "img/gallery/20241206_2025newyear02.webp",
+          "alt": "2025年賀状 ボツ2"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["2025年賀状"]
+    },
+    {
+      "id": "20250127_illust",
+      "title": "天使と悪魔",
+      "date": "2025-01-27",
+      "images": [
+        {
+          "src": "img/gallery/20250127_illust.webp",
+          "alt": "天使と悪魔 入稿用"
+        },
+        {
+          "src": "img/gallery/20250127_illust.mp4",
+          "alt": "天使と悪魔3 天使と悪魔（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["天使と悪魔"]
+    },
+    {
+      "id": "20260314_design",
+      "title": "ハリネズミ依頼シート",
+      "date": "2026-03-14",
+      "images": [
+        {
+          "src": "img/gallery/20260314_design.webp",
+          "alt": "ハリネズミ依頼シート テンプレート"
+        },
+        {
+          "src": "img/gallery/20260314_design01.webp",
+          "alt": "ハリネズミ依頼シート 記入サンプル"
+        },
+        {
+          "src": "img/gallery/20260314_design02.webp",
+          "alt": "ハリネズミ依頼シート 補足"
+        }
+      ],
+      "tags": ["design", "digital"],
+      "description": ["ハリネズミ依頼シート"]
+    },
+    {
+      "id": "20260410_illust",
+      "title": "ドット絵",
+      "date": "2026-04-10",
+      "images": [
+        {
+          "src": "img/gallery/20260410_illust.webp",
+          "alt": "ドット絵01"
+        },
+        {
+          "src": "img/gallery/20260410_illust01.webp",
+          "alt": "ドット絵02"
+        },
+        {
+          "src": "img/gallery/20260410_illust02.webp",
+          "alt": "ドット絵03"
+        },
+        {
+          "src": "img/gallery/20260410_illust03.webp",
+          "alt": "ドット絵04"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["ドット絵"]
+    },
+    {
+      "id": "20260904_illust",
+      "title": "ペヨーテ",
+      "date": "2026-09-04",
+      "images": [
+        {
+          "src": "img/gallery/20260904_illust.webp",
+          "alt": "ペヨーテ"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["ペヨーテ"]
+    },
+    {
+      "id": "20150830_illust",
+      "title": "平安天使",
+      "date": "2015-08-30",
+      "images": [
+        {
+          "src": "img/gallery/20150830_illust.webp",
+          "alt": "GEISAI展示 編集後 納品データ U732448-5 平安天使"
+        },
+        {
+          "src": "img/gallery/20150830_illust01.webp",
+          "alt": "平安天使-馬（白黒）"
+        },
+        {
+          "src": "img/gallery/20150830_illust02.webp",
+          "alt": "平安天使-子（白黒）"
+        },
+        {
+          "src": "img/gallery/20150830_illust03.webp",
+          "alt": "平安天使-寅（白黒）"
+        },
+        {
+          "src": "img/gallery/20150830_illust04.webp",
+          "alt": "平安天使-戌（白黒）"
+        },
+        {
+          "src": "img/gallery/20150830_illust05.webp",
+          "alt": "平安天使"
+        }
+      ],
+      "tags": ["illustration", "assignment"],
+      "description": ["平安天使"]
+    },
+    {
+      "id": "20150801_assignment",
+      "title": "平安天使2",
+      "date": "2015-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20150801_assignment.webp",
+          "alt": "平安天使2"
+        },
+        {
+          "src": "img/gallery/20150801_assignment01.webp",
+          "alt": "平安天使2"
+        },
+        {
+          "src": "img/gallery/20150801_assignment02.webp",
+          "alt": "平安天使2"
+        },
+        {
+          "src": "img/gallery/20150801_assignment03.webp",
+          "alt": "平安天使2"
+        },
+        {
+          "src": "img/gallery/20150801_assignment04.webp",
+          "alt": "平安天使2"
+        }
+      ],
+      "tags": ["illustration", "assignment"],
+      "description": ["平安天使2"]
+    },
+    {
+      "id": "20190116_work",
+      "title": "カラオケ大会の依頼",
+      "date": "2019-01-16",
+      "images": [
+        {
+          "src": "img/gallery/20190116_work.webp",
+          "alt": "001修正"
+        },
+        {
+          "src": "img/gallery/20190116_work01.webp",
+          "alt": "カラオケ大会の依頼"
+        },
+        {
+          "src": "img/gallery/20190116_work02.webp",
+          "alt": "カラオケ大会の依頼"
+        },
+        {
+          "src": "img/gallery/20190116_work03.webp",
+          "alt": "カラオケ大会の依頼"
+        }
+      ],
+      "tags": ["illustration", "work", "digital"],
+      "description": ["カラオケ大会の依頼"]
+    },
+    {
+      "id": "20191122_work",
+      "title": "かつしかFM依頼",
+      "date": "2019-11-22",
+      "images": [
+        {
+          "src": "img/gallery/20191122_work.webp",
+          "alt": "バナー"
+        },
+        {
+          "src": "img/gallery/20191122_work01.webp",
+          "alt": "とら後立喜"
+        },
+        {
+          "src": "img/gallery/20191122_work02.webp",
+          "alt": "にゃにゃ"
+        },
+        {
+          "src": "img/gallery/20191122_work03.gif",
+          "alt": "ネコ首振り"
+        },
+        {
+          "src": "img/gallery/20191122_work04.gif",
+          "alt": "ネコ"
+        },
+        {
+          "src": "img/gallery/20191122_work05.webp",
+          "alt": "ライブ絵アニメ"
+        },
+        {
+          "src": "img/gallery/20191122_work06.gif",
+          "alt": "ドラゴンアニメ0"
+        }
+      ],
+      "tags": ["illustration", "work", "digital"],
+      "description": ["かつしかFM依頼"],
+      "links": [
+        {
+          "url": "https://x.com/nyanya7MHz",
+          "label": "公式サイトへ"
+        }
+      ]
+    },
+    {
+      "id": "20230306_illust",
+      "title": "キタサンブラック",
+      "date": "2023-03-06",
+      "images": [
+        {
+          "src": "img/gallery/20230306_illust.webp",
+          "alt": "キタサンブラック"
+        }
+      ],
+      "tags": ["illustration", "work", "digital"],
+      "description": ["キタサンブラック"]
+    },
+    {
+      "id": "20230801_illust",
+      "title": "オリジナルキャラクター",
+      "date": "2023-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20230801_illust.webp",
+          "alt": "イラスト"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["オリジナルキャラクター"]
+    },
+    {
+      "id": "20251109_design",
+      "title": "ネームプレート",
+      "date": "2025-11-09",
+      "images": [
+        {
+          "src": "img/gallery/20251109_design.webp",
+          "alt": "ネームプレート"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["ネームプレート"]
+    },
+    {
+      "id": "20160205_assignment",
+      "title": "卒業制作 アニマルツリー",
+      "date": "2016-02-05",
+      "images": [
+        {
+          "src": "img/gallery/20160205_assignment.webp",
+          "alt": "卒業制作 アニマルツリー"
+        },
+        {
+          "src": "img/gallery/20160205_assignment01.webp",
+          "alt": "卒業制作 アニマルツリー"
+        },
+        {
+          "src": "img/gallery/20160205_assignment02.webp",
+          "alt": "デスクトップ画面"
+        },
+        {
+          "src": "img/gallery/20160205_assignment03.webp",
+          "alt": "卒業制作 アニマルツリー"
+        },
+        {
+          "src": "img/gallery/20160205_assignment04.webp",
+          "alt": "卒業制作 アニマルツリー"
+        },
+        {
+          "src": "img/gallery/20160205_assignment05.webp",
+          "alt": "動物1"
+        },
+        {
+          "src": "img/gallery/20160205_assignment06.webp",
+          "alt": "動物2"
+        },
+        {
+          "src": "img/gallery/20160205_assignment07.webp",
+          "alt": "動物3"
+        },
+        {
+          "src": "img/gallery/20160205_assignment08.webp",
+          "alt": "動物4"
+        },
+        {
+          "src": "img/gallery/20160205_assignment09.webp",
+          "alt": "動物5"
+        },
+        {
+          "src": "img/gallery/20160205_assignment10.webp",
+          "alt": "動物6"
+        },
+        {
+          "src": "img/gallery/20160205_assignment11.mp4",
+          "alt": "動画 demo1"
+        },
+        {
+          "src": "img/gallery/20160205_assignment12.mp4",
+          "alt": "動画 demo2"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["卒業制作 アニマルツリー"]
+    },
+    {
+      "id": "20150829_1handmade",
+      "title": "お面",
+      "date": "2015-08-29",
+      "images": [
+        {
+          "src": "img/gallery/20150829_1handmade.webp",
+          "alt": "お面"
+        }
+      ],
+      "tags": ["handmade"],
+      "description": ["お面"]
+    },
+    {
+      "id": "20150915_assignment",
+      "title": "募金サイト",
+      "date": "2015-09-15",
+      "images": [
+        {
+          "src": "img/gallery/20150915_assignment.webp",
+          "alt": "募金サイト"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["募金サイト"]
+    },
+    {
+      "id": "20160415_design",
+      "title": "ネームプレート",
+      "date": "2016-04-15",
+      "images": [
+        {
+          "src": "img/gallery/20160415_design.webp",
+          "alt": "ネームプレート"
+        }
+      ],
+      "tags": ["design", "print", "digital"],
+      "description": ["ネームプレート"]
+    },
+    {
+      "id": "20150201_assignment",
+      "title": "練習",
+      "date": "2015-02-01",
+      "images": [
+        {
+          "src": "img/gallery/20150201_assignment.webp",
+          "alt": "練習"
+        },
+        {
+          "src": "img/gallery/20150201_assignment01.webp",
+          "alt": "練習"
+        },
+        {
+          "src": "img/gallery/20150201_assignment02.webp",
+          "alt": "練習"
+        },
+        {
+          "src": "img/gallery/20150201_assignment03.webp",
+          "alt": "練習"
+        },
+        {
+          "src": "img/gallery/20150201_assignment04.webp",
+          "alt": "練習"
+        },
+        {
+          "src": "img/gallery/20150201_assignment05.webp",
+          "alt": "練習"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["練習"]
+    },
+    {
+      "id": "20110401_assignment",
+      "title": "着色デッサン",
+      "date": "2011-04-01",
+      "images": [
+        {
+          "src": "img/gallery/20110401_assignment.webp",
+          "alt": "着色デッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["着色デッサン"]
+    },
+    {
+      "id": "20110402_assignment",
+      "title": "着色デッサン",
+      "date": "2011-04-02",
+      "images": [
+        {
+          "src": "img/gallery/20110402_assignment.webp",
+          "alt": "着色デッサン"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["着色デッサン"]
+    },
+    {
+      "id": "20140401_assignment",
+      "title": "バサラ",
+      "date": "2014-04-01",
+      "images": [
+        {
+          "src": "img/gallery/20140401_assignment.webp",
+          "alt": "バサラ"
+        }
+      ],
+      "tags": ["illustration", "fanart", "digital"],
+      "description": ["バサラ"]
+    },
+    {
+      "id": "20140801_assignment",
+      "title": "花の鎖",
+      "date": "2014-08-01",
+      "images": [
+        {
+          "src": "img/gallery/20140801_assignment.webp",
+          "alt": "花の鎖"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["花の鎖"]
+    },
+    {
+      "id": "20141101_assignment",
+      "title": "公園",
+      "date": "2014-11-01",
+      "images": [
+        {
+          "src": "img/gallery/20141101_assignment.webp",
+          "alt": "公園"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["公園"]
+    },
+    {
+      "id": "20140501_assignment",
+      "title": "世界で1番大きな携挨拶",
+      "date": "2014-05-01",
+      "images": [
+        {
+          "src": "img/gallery/20140501_assignment.webp",
+          "alt": "世界で1番大きな携挨拶"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["世界で1番大きな携挨拶"]
+    },
+    {
+      "id": "20140901_assignment",
+      "title": "おばけ",
+      "date": "2014-09-01",
+      "images": [
+        {
+          "src": "img/gallery/20140901_assignment.webp",
+          "alt": "おばけ"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["おばけ"]
+    },
+    {
+      "id": "20151101_assignment",
+      "title": "挿絵の提案",
+      "date": "2015-11-01",
+      "images": [
+        {
+          "src": "img/gallery/20151101_assignment.webp",
+          "alt": "挿絵の提案"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["挿絵の提案"]
+    },
+    {
+      "id": "20150601_1assignment",
+      "title": "アニメ塗り",
+      "date": "2015-06-01",
+      "images": [
+        {
+          "src": "img/gallery/20150601_1assignment.webp",
+          "alt": "アニメ塗り"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["アニメ塗り"]
+    },
+    {
+      "id": "20150601_illust",
+      "title": "クジラ雲",
+      "date": "2015-06-01",
+      "images": [
+        {
+          "src": "img/gallery/20150601_illust.webp",
+          "alt": "クジラ雲（白黒）"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["クジラ雲"]
+    },
+    {
+      "id": "20130601_assignment",
+      "title": "ピクトグラム",
+      "date": "2013-06-01",
+      "images": [
+        {
+          "src": "img/gallery/20130601_assignment.webp",
+          "alt": "ピクト"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["ピクトグラム"]
+    },
+    {
+      "id": "20150829_2handmade",
+      "title": "犬の眼鏡置き",
+      "date": "2015-08-29",
+      "images": [
+        {
+          "src": "img/gallery/20150829_2handmade.webp",
+          "alt": "眼鏡置き 投稿用加工"
+        },
+        {
+          "src": "img/gallery/20150829_2handmade01.webp",
+          "alt": "犬の眼鏡置き"
+        },
+        {
+          "src": "img/gallery/20150829_2handmade02.webp",
+          "alt": "犬の眼鏡置き"
+        }
+      ],
+      "tags": ["handmade", "assignment"],
+      "description": ["犬の眼鏡置き"]
+    },
+    {
+      "id": "20150601_2assignment",
+      "title": "クロッキー",
+      "date": "2015-06-01",
+      "images": [
+        {
+          "src": "img/gallery/20150601_2assignment.webp",
+          "alt": "カップヌードル（白黒）"
+        },
+        {
+          "src": "img/gallery/20150601_2assignment01.webp",
+          "alt": "アスパラガス（白黒）"
+        }
+      ],
+      "tags": ["assignment", "sketch", "analog"],
+      "description": ["クロッキー"]
+    },
+    {
+      "id": "20150708_assignment",
+      "title": "アメリカン・タイムス",
+      "date": "2015-07-08",
+      "images": [
+        {
+          "src": "img/gallery/20150708_assignment.webp",
+          "alt": "アメリカン・タイムス"
+        },
+        {
+          "src": "img/gallery/20150708_assignment01.webp",
+          "alt": "アメリカン・タイムス"
+        },
+        {
+          "src": "img/gallery/20150708_assignment02.webp",
+          "alt": "アメリカン・タイムス"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["アメリカン・タイムス"]
+    },
+    {
+      "id": "20130501_assignment",
+      "title": "4コマ",
+      "date": "2013-05-01",
+      "images": [
+        {
+          "src": "img/gallery/20130501_assignment.webp",
+          "alt": "4コマ"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["4コマ"]
+    },
+    {
+      "id": "20150901_assignment",
+      "title": "犬100",
+      "date": "2015-09-01",
+      "images": [
+        {
+          "src": "img/gallery/20150901_assignment.webp",
+          "alt": "二頭"
+        },
+        {
+          "src": "img/gallery/20150901_assignment01.webp",
+          "alt": "犬100"
+        },
+        {
+          "src": "img/gallery/20150901_assignment02.webp",
+          "alt": "犬100"
+        },
+        {
+          "src": "img/gallery/20150901_assignment03.webp",
+          "alt": "犬100"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["犬100"]
+    },
+    {
+      "id": "20130401_illust",
+      "title": "馬に念仏",
+      "date": "2013-04-01",
+      "images": [
+        {
+          "src": "img/gallery/20130401_illust.webp",
+          "alt": "用語動物（馬に念仏）"
+        }
+      ],
+      "tags": ["illustration", "digital"],
+      "description": ["馬に念仏"]
+    },
+    {
+      "id": "20121030_assignment",
+      "title": "卒業制作 OUT キャラクター",
+      "date": "2012-10-30",
+      "images": [
+        {
+          "src": "img/gallery/20121030_assignment.webp",
+          "alt": "キャラデザ1"
+        },
+        {
+          "src": "img/gallery/20121030_assignment01.webp",
+          "alt": "キャラクターNO.2"
+        },
+        {
+          "src": "img/gallery/20121030_assignment02.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment03.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment04.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment05.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment06.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment07.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment08.webp",
+          "alt": "卒業制作 OUT キャラクター"
+        },
+        {
+          "src": "img/gallery/20121030_assignment09.webp",
+          "alt": "ぶりかり"
+        },
+        {
+          "src": "img/gallery/20121030_assignment10.webp",
+          "alt": "ジャイアントスネ夫"
+        },
+        {
+          "src": "img/gallery/20121030_assignment11.webp",
+          "alt": "ピクト２"
+        }
+      ],
+      "tags": ["assignment"],
+      "description": ["卒業制作 OUT キャラクター"]
+    },
+    {
+      "id": "20240214_trpg-wandis",
+      "title": "ワンルーム・ディスコン自陣",
+      "date": "2024-02-14",
+      "images": [
+        {
+          "src": "img/gallery/20240214_trpg-wandis.webp",
+          "alt": "ワンディス（いお）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis01.webp",
+          "alt": "ワンディス（はじめ）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis02.webp",
+          "alt": "ワンディス（はじめ） 没"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis03.webp",
+          "alt": "ワンディス（はるち）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis04.webp",
+          "alt": "ワンディス（ぼっさん）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis05.webp",
+          "alt": "ワンディス（KP）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis.mp4",
+          "alt": "ワンディス（いお）（タイムラプス）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis01.mp4",
+          "alt": "ワンディス（はじめ）（タイムラプス）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis03.mp4",
+          "alt": "ワンディス（はるち）（タイムラプス）"
+        },
+        {
+          "src": "img/gallery/20240214_trpg-wandis05.mp4",
+          "alt": "ワンディス（KP）（タイムラプス）"
+        }
+      ],
+      "tags": ["illustration", "trpg", "digital"],
+      "description": ["ワンルーム・ディスコン自陣"]
+    },
+    {
+      "id": "20250819_1handmade",
+      "title": "ハリネズミ",
+      "date": "2025-08-19",
+      "images": [
+        {
+          "src": "img/gallery/20250819_1handmade.webp",
+          "alt": "20250819春のハリネズミ"
+        },
+        {
+          "src": "img/gallery/20250819_1handmade01.webp",
+          "alt": "夏のハリネズミ"
+        },
+        {
+          "src": "img/gallery/20250819_1handmade02.webp",
+          "alt": "秋のハリネズミ"
+        },
+        {
+          "src": "img/gallery/20250819_1handmade03.webp",
+          "alt": "冬のハリネズミ"
+        },
+        {
+          "src": "img/gallery/20250819_1handmade04.webp",
+          "alt": "夜空のハリネズミ"
+        },
+        {
+          "src": "img/gallery/20250819_1handmade05.webp",
+          "alt": "夢見るハリネズミ"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["ハリネズミ"]
+    },
+    {
+      "id": "20250819_2handmade",
+      "title": "動物のマカロン",
+      "date": "2025-08-19",
+      "images": [
+        {
+          "src": "img/gallery/20250819_2handmade.webp",
+          "alt": "兎のマカロン"
+        },
+        {
+          "src": "img/gallery/20250819_2handmade01.webp",
+          "alt": "王兎のマカロン"
+        },
+        {
+          "src": "img/gallery/20250819_2handmade02.webp",
+          "alt": "狐のマカロン"
+        },
+        {
+          "src": "img/gallery/20250819_2handmade03.webp",
+          "alt": "金狐のマカロン"
+        },
+        {
+          "src": "img/gallery/20250819_2handmade04.webp",
+          "alt": "狸のマカロン"
+        },
+        {
+          "src": "img/gallery/20250819_2handmade05.webp",
+          "alt": "福狸のマカロン"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["動物のマカロン"]
+    },
+    {
+      "id": "20250819_3handmade",
+      "title": "トランプのA",
+      "date": "2025-08-19",
+      "images": [
+        {
+          "src": "img/gallery/20250819_3handmade.webp",
+          "alt": "ハートのA"
+        },
+        {
+          "src": "img/gallery/20250819_3handmade01.webp",
+          "alt": "ダイヤのA"
+        },
+        {
+          "src": "img/gallery/20250819_3handmade02.webp",
+          "alt": "クローバーのA"
+        },
+        {
+          "src": "img/gallery/20250819_3handmade03.webp",
+          "alt": "スペードのA"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["トランプのA"]
+    },
+    {
+      "id": "20250819_4handmade",
+      "title": "オレンジとメンダコ",
+      "date": "2025-08-19",
+      "images": [
+        {
+          "src": "img/gallery/20250819_4handmade.webp",
+          "alt": "オレンジとメンダコ"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["オレンジとメンダコ"]
+    },
+    {
+      "id": "20260927_goods",
+      "title": "探索者グッズ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_goods.webp",
+          "alt": "探索者グッズ"
+        },
+        {
+          "src": "img/gallery/20260927_goods01.webp",
+          "alt": "探索者グッズ01"
+        }
+      ],
+      "tags": ["handmade", "resin", "trpg"],
+      "description": ["探索者グッズ"]
+    },
+    {
+      "id": "20260927_1goods",
+      "title": "探索者グッズ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_1goods.webp",
+          "alt": "1探索者グッズ"
+        },
+        {
+          "src": "img/gallery/20260927_1goods01.webp",
+          "alt": "1探索者グッズ01"
+        }
+      ],
+      "tags": ["handmade", "resin", "trpg"],
+      "description": ["探索者グッズ"]
+    },
+    {
+      "id": "20260927_2goods",
+      "title": "探索者グッズ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_2goods.webp",
+          "alt": "2探索者グッズ"
+        },
+        {
+          "src": "img/gallery/20260927_2goods01.webp",
+          "alt": "2探索者グッズ01"
+        }
+      ],
+      "tags": ["handmade", "resin", "trpg"],
+      "description": ["探索者グッズ"]
+    },
+    {
+      "id": "20260927_3goods",
+      "title": "探索者グッズ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_3goods.webp",
+          "alt": "3探索者グッズ"
+        }
+      ],
+      "tags": ["handmade", "resin", "trpg"],
+      "description": ["探索者グッズ"]
+    },
+    {
+      "id": "20260927_4goods",
+      "title": "探索者グッズ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_4goods.webp",
+          "alt": "4探索者グッズ"
+        },
+        {
+          "src": "img/gallery/20260927_4goods01.webp",
+          "alt": "4探索者グッズ01"
+        }
+      ],
+      "tags": ["handmade", "resin", "trpg"],
+      "description": ["探索者グッズ"]
+    },
+    {
+      "id": "20260927_1handmade",
+      "title": "メンダコ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_1handmade.webp",
+          "alt": "魔法使いなメンダコ"
+        },
+        {
+          "src": "img/gallery/20260927_1handmade01.webp",
+          "alt": "ケーキなメンダコ"
+        },
+        {
+          "src": "img/gallery/20260927_1handmade02.webp",
+          "alt": "白黒メンダコ"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["メンダコ"]
+    },
+    {
+      "id": "20260927_2handmade",
+      "title": "白黒ハリネズミ",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_2handmade.webp",
+          "alt": "白黒ハリネズミ"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["白黒ハリネズミ"]
+    },
+    {
+      "id": "20260927_3handmade",
+      "title": "透明なA",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_3handmade.webp",
+          "alt": "透明なA"
+        },
+        {
+          "src": "img/gallery/20260927_3handmade01.webp",
+          "alt": "透明なA (2)"
+        },
+        {
+          "src": "img/gallery/20260927_3handmade02.webp",
+          "alt": "透明なA (3)"
+        },
+        {
+          "src": "img/gallery/20260927_3handmade03.webp",
+          "alt": "透明なA (4)"
+        }
+      ],
+      "tags": ["handmade", "resin"],
+      "description": ["透明なA"]
+    },
+    {
+      "id": "20260927_4handmade",
+      "title": "恐竜シール",
+      "date": "2026-09-27",
+      "images": [
+        {
+          "src": "img/gallery/20260927_4handmade.webp",
+          "alt": "恐竜シール"
+        }
+      ],
+      "tags": ["handmade", "design"],
+      "description": ["恐竜シール"]
+    }
+  ]
+}
