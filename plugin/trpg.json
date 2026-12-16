@@ -68,6 +68,7 @@
       "weight": 71,
       "job": "山岳カメラマン",
       "scenario": "狂気山脈",
+      "handout":{ "number": "3A", "text": "伝説の見届け人" },
       "color": "#B5C18B",
       "sheets": [
         {
@@ -139,6 +140,7 @@
       "weight": 62,
       "job": "妖狸",
       "scenario": "死ね！花粉",
+      "handout":{ "number": null, "text": "あなたは花粉症だ" },
       "color": "#A6DDBC",
       "sheets": [
         {
@@ -190,6 +192,7 @@
       "weight": 64,
       "job": "私立探偵",
       "scenario": "Re:chain",
+      "handout": { "number": "PC1", "text": "依頼をうけます！" },
       "color": "#B53884",
       "sheets": [
         {
@@ -259,6 +262,8 @@
       "weight": 66,
       "job": "教授",
       "scenario": "泉下ノ葬送",
+      "handout": { "number":"探索者2", "text": "やさしい生物学教授" },
+
       "color": "#C7C7C7",
       "sheets": [
         {
@@ -328,6 +333,7 @@
       "weight": 57,
       "job": "高校生",
       "scenario": "████が消えた夏",
+      "handout": null,
       "color": "#B3B3D6",
       "sheets": [
         {
@@ -395,6 +401,7 @@
       "weight": 58,
       "job": "人肉工場運営者",
       "scenario": "一喰即犯",
+      "handout": { "number":"HO食人鬼", "text": "あなたは食べたい" },
       "color": "#8B1912",
       "sheets": [
         {
@@ -446,6 +453,7 @@
       "weight": 43,
       "job": "高校生",
       "scenario": "優しいエッチなお兄さんかお姉さんに監禁されて生きてるだけでえらいね〜よしよし〜されるだけのシナリオ（仮称）",
+      "handout": null,
       "color": "#F08604",
       "sheets": [
         {
@@ -543,6 +551,7 @@
       "weight": 68,
       "job": "大学生",
       "scenario": "The Hog Game",
+      "handout": null,
       "color": "#9AC6D9",
       "sheets": [
         {
@@ -598,6 +607,7 @@
       "weight": 52,
       "job": "自衛官",
       "scenario": "遭難者C",
+      "handout": null,
       "color": "#B22222",
       "sheets": [
         {
@@ -649,6 +659,7 @@
       "weight": 73,
       "job": "要人のメイド",
       "scenario": null,
+      "handout": null,
       "color": "#FFFFFF",
       "sheets": [
         {
@@ -700,6 +711,7 @@
       "weight": 47,
       "job": "占い師",
       "scenario": "芋虫",
+      "handout": null,
       "color": "#B1A4C6",
       "sheets": [
         {
@@ -809,6 +821,7 @@
       "weight": 71,
       "job": "大学生",
       "scenario": "ワンルーム・ディスコン",
+      "handout": { "number":"HO4", "text": "HO1の家に行くのが楽しみ♪" },
       "color": "#FFCB3F",
       "sheets": [
         {
@@ -882,6 +895,7 @@
       "weight": 80,
       "job": "宇宙飛行士",
       "scenario": "漂流宙域",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -933,6 +947,7 @@
       "weight": 65,
       "job": "ストーカー",
       "scenario": "グラトニヰ",
+      "handout": null,
       "color": "#861C2A",
       "sheets": [
         {
@@ -984,6 +999,7 @@
       "weight": 19,
       "job": "小学生",
       "scenario": "浅草デリストゥラ",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1035,6 +1051,7 @@
       "weight": 54,
       "job": "高校生",
       "scenario": "月と共に鳴く",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1104,6 +1121,7 @@
       "weight": 56,
       "job": "設計技術者",
       "scenario": "村ホラーRTA",
+      "handout": null,
       "color": "#FF00FF",
       "sheets": [
         {
@@ -1173,6 +1191,7 @@
       "weight": 85,
       "job": "美術教師",
       "scenario": "ソープスクール",
+      "handout": { "number":"HO4", "text": "先生って何考えてるの" },
       "color": null,
       "sheets": [
         {
@@ -1228,6 +1247,7 @@
       "weight": 49,
       "job": "元自衛隊パイロット",
       "scenario": "砂糖菓子7つ",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1297,6 +1317,8 @@
       "weight": 86,
       "job": "ジュエリー職人",
       "scenario": "沼男は誰だ？",
+      "handout":{ "number":"HO.4", "text": "あなたはHO1ととても親しい仲だ。" },
+
       "color": null,
       "sheets": [
         {
@@ -1384,6 +1406,7 @@
       "weight": 56,
       "job": "ジャーナリスト",
       "scenario": "旅館の捕食者",
+      "handout": { "number":"HO1", "text": "あなたには曲げられない正義感がある。" },
       "color": "#A89165",
       "sheets": [
         {
@@ -1457,6 +1480,7 @@
       "weight": 65,
       "job": "山岳救助隊",
       "scenario": "おばあちゃんちの裏山でカブトムシ捜索大作戦",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1516,6 +1540,7 @@
       "weight": 60,
       "job": "ヒモ",
       "scenario": "旧々校舎の七不思議",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1548,6 +1573,7 @@
       "weight": 80,
       "job": "デザイナー",
       "scenario": "カタシロ",
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1599,6 +1625,7 @@
       "weight": 58,
       "job": "精神科医",
       "scenario": "異説・狂人日記",
+      "handout": null,
       "color": "#4F4B59",
       "sheets": [
         {
@@ -1650,6 +1677,7 @@
       "weight": 58,
       "job": "精神科医",
       "scenario": "異説・狂人日記",
+      "handout": null,
       "color": "#4F4B59",
       "sheets": [
         {
@@ -1705,6 +1733,7 @@
       "weight": 62,
       "job": "キャスト",
       "scenario": null,
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1738,6 +1767,7 @@
       "weight": 50,
       "job": "高校生",
       "scenario": null,
+      "handout": null,
       "color": null,
       "sheets": [
         {
@@ -1770,6 +1800,7 @@
       "weight": 65,
       "job": "小説家",
       "scenario": null,
+      "handout": null,
       "color": null,
       "sheets": [
         {
